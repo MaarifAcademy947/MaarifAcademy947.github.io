@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Maarif Academy — Bayan transcription service worldwide: Urdu transcription, Arabic transcription, Pashto transcription, Farsi (Persian) transcription & English transcription, speech to text for bayans, speeches & lectures in any language. Online Qur'an & Islamic studies, book writing & publishing, maqala & thesis services. Europe, Qatar, the Gulf & worldwide.">
-<meta name="keywords" content="Maarif Academy, online Quran classes, Tajweed, Hifz, Islamic studies, book publishing, Urdu book writing, Pashto book, audio to book, bayan to book, malfuzat, shuroohat, bayan transcription, transcription service, Urdu transcription, Arabic transcription, Pashto transcription, Farsi transcription, Persian transcription, English transcription, speech to text, audio to text, transcribe bayan, transcribe speech, Urdu speech to text, Arabic speech to text, Pashto speech to text, Farsi speech to text, lecture transcription, dars transcription, maqala writing, thesis services, composing, typesetting, zakat, khairat, isal e sawab, mosque donation, build a mosque, ration distribution for the poor, build a hospital, sadaqah jariyah, nafli sadaqah, wajib zakat, Muhammad Naseer-ul-Haq">
+<meta name="description" content="Maarif Academy — میرے مضامین: daily Urdu articles on رد الحاد، ردِ دجالیت، قرآن پاک و سیرت، عقیدہ، فقہ و مسائل، حدیث شریف by Muhammad Naseer-ul-Haq. Bayan transcription service worldwide: Urdu transcription, Arabic transcription, Pashto transcription, Farsi (Persian) transcription & English transcription, speech to text for bayans, speeches & lectures in any language. Online Qur'an & Islamic studies, book writing & publishing, maqala & thesis services. Europe, Qatar, the Gulf & worldwide.">
+<meta name="keywords" content="Maarif Academy, online Quran classes, Tajweed, Hifz, Islamic studies, book publishing, Urdu book writing, Pashto book, audio to book, bayan to book, malfuzat, shuroohat, bayan transcription, transcription service, Urdu transcription, Arabic transcription, Pashto transcription, Farsi transcription, Persian transcription, English transcription, speech to text, audio to text, transcribe bayan, transcribe speech, Urdu speech to text, Arabic speech to text, Pashto speech to text, Farsi speech to text, lecture transcription, dars transcription, maqala writing, thesis services, composing, typesetting, zakat, khairat, isal e sawab, mosque donation, build a mosque, ration distribution for the poor, build a hospital, sadaqah jariyah, nafli sadaqah, wajib zakat, Muhammad Naseer-ul-Haq, میرے مضامین, رد الحاد, رد دجالیت, ایمان افروز تحریریں, daily Islamic articles Urdu, Hafiz Naseer Ul Haq, عقیدہ, فقہ و مسائل, حدیث شریف, سیرت النبی, Radd e Ilhad, Dajjal, Aqeedah series">
 <meta name="author" content="Muhammad Naseer-ul-Haq — Maarif Academy">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Maarif Academy — Bayan Transcription in Urdu, Arabic, Pashto, Farsi & English | Qur'an, Books & Publishing">
@@ -426,6 +426,77 @@ details p{color:var(--muted);padding:0 0 20px}
 .btn-fb:hover{background:#0f63cf;transform:translateY(-2px)}
 @media(max-width:860px){.write-grid{grid-template-columns:1fr}.write-feature .btn,.write-card .btn{width:100%}}
 
+
+/* ---------- Articles library ---------- */
+.art-ur-intro{font-family:"Amiri",serif;font-size:1.35rem;line-height:2.05;color:var(--gold);margin-top:14px}
+.art-pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
+.art-pill{border:1.5px solid var(--gold);background:var(--surface);color:var(--ink);border-radius:999px;padding:10px 20px;font-weight:800;cursor:pointer;min-height:48px;display:inline-flex;align-items:center;gap:8px;font-size:.92rem}
+.art-pill .urdu,.art-pill span{font-family:"Amiri",serif;font-size:1.12rem;font-weight:700}
+.art-pill b{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:.8rem}
+.art-pill:hover{border-color:var(--emerald3)}
+.art-pill.active{background:var(--emerald2);border-color:var(--emerald2);color:#fff}
+.art-pill.active b{background:rgba(255,255,255,.16);border-color:transparent;color:var(--gold2)}
+.art-count{text-align:center;color:var(--muted);font-weight:700;margin-bottom:28px;min-height:1.4em}
+.art-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.art-card{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,3.4vw,36px);box-shadow:0 14px 36px -20px rgba(7,51,43,.3);display:flex;flex-direction:column}
+.art-card:hover{border-color:var(--gold)}
+.art-card.hide{display:none}
+.art-feature{grid-column:1/-1;background:linear-gradient(165deg,var(--emerald),var(--emerald2));color:#f5efdd;border-color:rgba(201,162,39,.55)}
+.art-feature .art-title{color:#fff;font-size:clamp(1.7rem,4.4vw,2.4rem)}
+.art-feature .art-excerpt{color:#e9f0e6}
+.art-feature .art-date,.art-feature .art-sub{color:#c9d8cc}
+.art-feature .art-body p{color:#f2ecdc}
+.art-feature details.art-full{background:rgba(255,255,255,.05);border-color:rgba(201,162,39,.45)}
+.art-meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.art-badge{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#241a02;font-weight:800;border-radius:999px;padding:6px 18px;font-family:"Amiri",serif;font-size:1.08rem;line-height:1.7}
+.art-sub{font-family:"Amiri",serif;font-size:1.05rem;color:var(--muted)}
+.art-date{margin-inline-start:auto;font-weight:700;font-size:.88rem;color:var(--muted);font-family:"Amiri",serif;font-size:1.02rem}
+.art-title{font-family:"Amiri",serif;font-weight:700;font-size:clamp(1.45rem,3.4vw,1.85rem);line-height:1.95}
+.art-title[dir="ltr"]{font-family:"Marcellus",serif;font-weight:400;line-height:1.35}
+.art-excerpt{font-family:"Amiri",serif;font-size:1.22rem;line-height:2.05;color:var(--muted);margin-top:10px}
+.art-excerpt[dir="ltr"]{font-family:"Manrope",sans-serif;font-size:1rem;line-height:1.65}
+details.art-full{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:4px 22px;margin-top:18px}
+details.art-full summary{font-weight:800;color:var(--emerald3)}
+details.art-full summary span{font-family:"Amiri",serif;font-size:1.15rem}
+@media (prefers-color-scheme: dark){details.art-full summary{color:var(--gold2)}}
+.art-feature details.art-full summary{color:var(--gold2)}
+.art-body{padding:6px 0 20px}
+.art-body p{font-family:"Amiri",serif;font-size:1.28rem;line-height:2.15;margin-bottom:14px}
+.art-body p.ltr-p{font-family:"Manrope",sans-serif;font-size:1rem;line-height:1.7}
+.art-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.art-btn{border-radius:999px;padding:11px 20px;font-weight:800;font-size:.9rem;min-height:46px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-family:"Amiri",serif;font-size:1.08rem;line-height:1.6}
+.art-fb{background:#1877f2;border-color:#1877f2;color:#fff}
+.art-fb:hover{background:#0f63cf}
+.art-wa{background:#1faa55;border-color:#1faa55;color:#fff}
+.art-wa:hover{background:#178a44}
+.art-share{border-color:#1877f2;color:#1877f2}
+.art-copy{border-color:var(--gold);color:var(--ink)}
+.art-copy:hover,.art-share:hover{background:var(--surface2)}
+.art-feature .art-copy,.art-feature .art-share{background:transparent;color:var(--gold2)}
+.art-follow{margin-top:34px;background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:clamp(26px,4vw,40px);display:flex;gap:26px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.art-follow h3{font-family:"Amiri",serif;font-size:1.7rem;line-height:1.9}
+.art-follow p{color:var(--muted);max-width:640px;margin-top:6px}
+@media(max-width:860px){.art-grid{grid-template-columns:1fr}.art-date{margin-inline-start:0}.art-actions .art-btn{flex:1 1 44%}.art-follow .btn{width:100%}}
+
+
+/* ---------- Article cover images ---------- */
+.art-cover{position:relative;overflow:hidden;border-radius:18px;margin-bottom:22px;padding:30px 26px 24px;text-align:center;color:#fdf6dd;border:1px solid rgba(201,162,39,.65);min-height:196px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:radial-gradient(120% 150% at 50% -30%,rgba(231,198,90,.34),transparent 55%),linear-gradient(160deg,#0e6b57,#07332b 62%,#04231c)}
+.art-cover::before,.art-cover::after{content:"";position:absolute;width:170px;height:170px;border:1.5px solid rgba(231,198,90,.28);transform:rotate(45deg);border-radius:26px}
+.art-cover::before{top:-105px;left:-70px}
+.art-cover::after{bottom:-115px;right:-70px}
+.art-cover.cov-b{background:radial-gradient(120% 150% at 85% -30%,rgba(231,198,90,.3),transparent 55%),linear-gradient(200deg,#0b4a3e,#062a22 60%,#031a15)}
+.art-cover.cov-c{background:radial-gradient(120% 150% at 15% -30%,rgba(231,198,90,.32),transparent 55%),linear-gradient(140deg,#115e4b,#07332b 58%,#052e26)}
+.art-cover .cov-ic{width:46px;height:46px;color:var(--gold2);position:relative;z-index:1}
+.art-cover .cov-cat{position:relative;z-index:1;font-family:"Amiri",serif;font-size:1.12rem;line-height:1.7;color:var(--gold2);border:1px solid rgba(231,198,90,.6);border-radius:999px;padding:2px 18px;background:rgba(4,32,26,.45)}
+.art-cover .cov-title{position:relative;z-index:1;font-family:"Amiri",serif;font-weight:700;font-size:clamp(1.45rem,3.6vw,2rem);line-height:1.95;color:#fff;max-width:640px;text-wrap:balance}
+.art-cover .cov-title[dir="ltr"]{font-family:"Marcellus",serif;font-weight:400;font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.4}
+.art-cover .cov-rule{position:relative;z-index:1;display:flex;align-items:center;gap:10px;width:min(300px,70%)}
+.art-cover .cov-rule::before,.art-cover .cov-rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}
+.art-cover .cov-rule::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.art-cover .cov-rule i{width:8px;height:8px;background:var(--gold2);transform:rotate(45deg);flex:none}
+.art-cover .cov-author{position:relative;z-index:1;font-family:"Amiri",serif;font-size:1.18rem;line-height:1.8;color:var(--gold-soft)}
+@media(max-width:560px){.art-cover{min-height:172px;padding:24px 18px 20px}}
+
 /* ---------- Footer ---------- */
 footer{background:var(--emerald);color:#d9e6da;padding:64px 0 110px;border-top:1px solid rgba(201,162,39,.4)}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
@@ -448,6 +519,9 @@ footer ul a:hover{color:var(--gold2)}
   .tabbar a.cta{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#241a02}
 }
 </style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ItemList", "name": "میرے مضامین — Daily Articles by Muhammad Naseer-ul-Haq, Maarif Academy", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "BlogPosting", "headline": "اگر اللہ ہے تو نظر کیوں نہیں آتا؟ جو چیز آنکھ سے نہ دکھے، کیا وہ ہوتی ہی نہیں؟", "articleSection": "رد الحاد", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0HioXSREMTDprGXaYcNjekdDF8izbXzBYKEZLFv3zWaN7kKiiBEFJA47ssjfvkqT5l&id=100094519449892", "description": "آپ کو پتا ہے، آج کل یہ سوال سب سے زیادہ پوچھا جاتا ہے۔ کوئی نوجوان موبائل پر ویڈیو دیکھ کر کہتا ہے، اگر اللہ ہے تو دکھاؤ، سامنے لاؤ، پھر مانیں گے۔ سننے میں یہ بات بڑی سائنسی لگتی ہے، جیسے کہنے والا صرف ثبوت مانگ رہا ہو۔ مگر ذرا…"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "BlogPosting", "headline": "Aqeedah Number 13 — Allah Azal Se Rab Aur Khaliq Hai", "articleSection": "عقیدہ", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Lq7ER33CbfPSRYTi2aaHs3itjEuqfRzpE76Y8QtDhR8fLzNdF3gpdzxoe5oJAPSFl&id=100094519449892", "description": "اللہ تعالیٰ کے لیے ربوبیت کی حقیقت ثابت تھی، حالانکہ کوئی مربوب (پرورش پانے والا) موجود نہ تھا؛ اور اس کے لیے خالق ہونے کی حقیقت ثابت تھی، حالانکہ کوئی مخلوق موجود نہ…"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "BlogPosting", "headline": "ہر نبی نے اپنی امت کو دجال سے کیوں ڈرایا؟", "articleSection": "ردِ دجالیت", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/100094519449892/posts/1039188112575161/?app=fbl", "description": "ایک گاؤں کے کنارے پرانا کنواں تھا۔ اوپر سے گھاس اگ آئی تھی، دیکھنے والے کو زمین ہی لگتی تھی۔ بزرگ ہر بچے کو ایک ہی بات کہتے تھے: ادھر قدم نہ رکھنا، نیچے گہرائی ہے۔ بچے بڑے ہوئے، ان کے بچے آئے، بات پھر دہرائی گئی۔ سوال یہ ہے کہ…"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "BlogPosting", "headline": "Khoon Nikalne Se Wudu Toot Jata Hai?", "articleSection": "فقہ و مسائل", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02kWkbtxTMnyr3v9uunvBvXTki7NdGvPJXre9gth84MkqDvsBved5fLkC4nS9TZgjsl&id=100094519449892", "description": "جواب: اگر خون نکل کر بہہ پڑے، یعنی اپنی جگہ سے بہہ کر اس جگہ تک پہنچ جائے جسے وضو یا غسل میں دھونا فرض ہے، تو وضو ٹوٹ جاتا ہے۔ ناک سے خون بہہ کر نکل آئے تو بھی یہی حکم ہے۔ البتہ اگر صرف معمولی سا دھبہ اوپر آ جائے اور خون بہے…"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "BlogPosting", "headline": "الحاد اب کتاب میں نہیں، آپ کی جیب میں ہے — موبائل نے شک کو گھر گھر کیسے پہنچایا؟", "articleSection": "رد الحاد", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0RHcHYjkoeHWsYeCvHPBHbDe7qkpcTHFCSiXirMyK25pTkF6HxTrY25ZfDEq3iuqyl&id=100094519449892", "description": "آپ کو پتا ہے، پہلے زمانے میں الحاد کی کتاب حاصل کرنا بھی مشکل تھا۔ بڑے شہر کی لائبریری جانا پڑتا تھا، استاد سے بحث کرنی پڑتی تھی۔ آج حال یہ ہے کہ ایک نوجوان رات کو بستر پر لیٹا موبائل چلا رہا ہوتا ہے، اور تیس سیکنڈ کی ایک ویڈیو…"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "BlogPosting", "headline": "Aqeedah Number 12 — Allah Khaliq Aur Bari Azal Se Hai", "articleSection": "عقیدہ", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid07cEcPtYqBPEc5snoRNBjAPwoY7nnuFhHTgcvYyceqS8cEAtrfs1D43gB1Dnrn79El&id=100094519449892", "description": "عربی متن: لَيْسَ بَعْدَ خَلْقِ الْخَلْقِ اسْتَفَادَ اسْمَ الْخَالِقِ، وَلَا بِإِحْدَاثِهِ الْبَرِيَّةَ اسْتَفَادَ اسْمَ…"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "BlogPosting", "headline": "Ayat Al-Kursi — Allah Ki Hifazat Wali Aayat", "articleSection": "قرآن پاک و سیرت", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/reel/1423399162987478/", "description": "Sunein Ayat Al-Kursi ki tilawat Urdu tarjumay ke saath. Allah Ta'ala hum sab ko apni hifazat mein rakhe.…"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "BlogPosting", "headline": "طاقت ہاتھ میں ہو تو معاف کرنا سب سے مشکل کیوں ہوتا ہے؟", "articleSection": "قرآن پاک و سیرت", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021ChedC3PSJxdziJ98njDa85hDYr1i2hNbWkGyHRUdi3Q63ZjQmttbJ1fa1y8vR9Xl&id=100094519449892", "description": "ایک آدمی برسوں آپ کو ستاتا رہا ہو۔ گھر سے نکالا ہو۔ آپ کے ساتھیوں کو تکلیف دی ہو۔ آپ کے خلاف جنگیں لڑی ہوں۔ پھر ایک دن حالات بدل جائیں۔ وہی آدمی آپ کے سامنے کھڑا ہو، بے بس، اور فیصلہ آپ کے ہاتھ میں…"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "BlogPosting", "headline": "اللہ صورت اور مال نہیں دیکھتا، دل اور عمل دیکھتا ہے", "articleSection": "حدیث شریف", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid035NFRJYQS6s4gj8YQdFuYJoJE9rJhBaRy2becpBCSHf7rHXL7sSqd8NeCBf5kENZl&id=100094519449892", "description": "إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ…"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "BlogPosting", "headline": "Jumme Ke Din Ghusl — Sunnat Hai Ya Wajib?", "articleSection": "فقہ و مسائل", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0BVKNMb4LYuPYhoiAwwvtu34nq8AuJEFrf8Qq1JRzxPMHhCJEZDCPQNWPUtf3KL7Kl&id=100094519449892", "description": "سوال: کیا جمعہ کے دن غسل کرنا سنت ہے؟ اور اگر کوئی غسل نہ کرے تو کیا اس کی نماز ہو جاتی…"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "BlogPosting", "headline": "06 رجب شریف — حضرت خواجہ معین الدین چشتی اجمیری رحمۃ اللہ علیہ", "articleSection": "رجب شریف", "inLanguage": "ur", "author": {"@type": "Person", "name": "Muhammad Naseer-ul-Haq"}, "publisher": {"@type": "EducationalOrganization", "name": "Maarif Academy"}, "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0S26HTaM8n6G2VUFDJCoe9BSFNfTnWoJHo5neZfnD3EfReaJm7TmVCNcW7u62VUpul&id=100094519449892", "description": "06 رجب شریف، حضرت خواجہ معین الدین چشتی اجمیری رحمۃ اللہ علیہ۔ اللہ پاک آپ کے صدقے ہماری مغفرت فرمائے اور دلوں کو نور ایمان سے منور فرمائے۔…"}}]}
+</script>
 </head>
 <body>
 
@@ -719,42 +793,449 @@ footer ul a:hover{color:var(--gold2)}
     <div class="sec-head reveal">
       <p class="over">Daily Writings · روزانہ کی تحریر</p>
       <h2><span class="urdu" lang="ur" dir="rtl">میرے مضامین</span> — My Daily Articles</h2>
-      <p>Every day, Muhammad Naseer-ul-Haq publishes a new writing — an image with its article — on <b>ردِ دجالیت</b> (refuting Dajjalism), <b>ردِ الحاد</b> (refuting atheism), <b>سیرت</b> (Seerat), <b>قرآن</b> (Qur'an) and more. Read them here and on his Facebook page, linked with Maarif Academy.</p>
+      <p>Every day, Muhammad Naseer-ul-Haq publishes a new writing — an image with its article — on <b>رد الحاد</b> (refuting atheism), <b>ردِ دجالیت</b> (refuting Dajjalism), <b>قرآن پاک و سیرت</b>, <b>عقیدہ</b>, <b>فقہ و مسائل</b>, <b>حدیث شریف</b> and more. Every article is complete right here on this website, with its cover image — you never need to go to Facebook to read it. If you prefer, an optional “فیس بک پر پڑھیں” (Read on Facebook) button sits below each article. Share each one as sadaqah jariyah so it reaches the whole world.</p>
+      <p class="art-ur-intro" lang="ur" dir="rtl">ہر تحریر مکمل، تصویر کے ساتھ، یہیں اسی ویب سائٹ پر موجود ہے — پڑھنے کے لیے فیس بک جانا لازم نہیں۔ چاہیں تو ہر تحریر کے نیچے «فیس بک پر پڑھیں» کے آپشن سے وہاں بھی پڑھ سکتے ہیں۔ مکمل پڑھیں، آگے شیئر کریں، اور روزانہ کی نئی تحریر بھی یہیں شامل ہوتی رہے گی، ان شاء اللہ۔</p>
     </div>
-    <div class="write-cats reveal" aria-label="Writing categories">
-      <a href="https://facebook.com/people/Hafiz-Naseer-Ul-Haq/100094519449892/" target="_blank" rel="noopener"><span class="urdu" lang="ur" dir="rtl">ردِ دجالیت</span> Refuting Dajjalism</a>
-      <a href="https://facebook.com/people/Hafiz-Naseer-Ul-Haq/100094519449892/" target="_blank" rel="noopener"><span class="urdu" lang="ur" dir="rtl">ردِ الحاد</span> Refuting Atheism</a>
-      <a href="https://facebook.com/people/Hafiz-Naseer-Ul-Haq/100094519449892/" target="_blank" rel="noopener"><span class="urdu" lang="ur" dir="rtl">سیرت النبی ﷺ</span> Seerat</a>
-      <a href="https://facebook.com/people/Hafiz-Naseer-Ul-Haq/100094519449892/" target="_blank" rel="noopener"><span class="urdu" lang="ur" dir="rtl">قرآن کریم</span> Qur'an</a>
-      <a href="https://facebook.com/people/Hafiz-Naseer-Ul-Haq/100094519449892/" target="_blank" rel="noopener"><span class="urdu" lang="ur" dir="rtl">حدیث و عقائد</span> Hadith &amp; Aqeedah</a>
+    <div class="art-pills reveal" role="group" aria-label="Filter articles by category">
+      <button type="button" class="art-pill active" data-filter="all"><span lang="ur" dir="rtl">تمام تحریریں</span> All <b>11</b></button>
+      <button type="button" class="art-pill" data-filter="رد الحاد"><span lang="ur" dir="rtl">رد الحاد</span> Refuting Atheism <b>2</b></button>
+      <button type="button" class="art-pill" data-filter="ردِ دجالیت"><span lang="ur" dir="rtl">ردِ دجالیت</span> Refuting Dajjalism <b>1</b></button>
+      <button type="button" class="art-pill" data-filter="قرآن پاک و سیرت"><span lang="ur" dir="rtl">قرآن پاک و سیرت</span> Qur'an & Seerat <b>2</b></button>
+      <button type="button" class="art-pill" data-filter="عقیدہ"><span lang="ur" dir="rtl">عقیدہ</span> Aqeedah <b>2</b></button>
+      <button type="button" class="art-pill" data-filter="فقہ و مسائل"><span lang="ur" dir="rtl">فقہ و مسائل</span> Fiqh & Masail <b>2</b></button>
+      <button type="button" class="art-pill" data-filter="حدیث شریف"><span lang="ur" dir="rtl">حدیث شریف</span> Hadith <b>1</b></button>
+      <button type="button" class="art-pill" data-filter="رجب شریف"><span lang="ur" dir="rtl">رجب شریف</span> Rajab Sharif <b>1</b></button>
     </div>
-    <div class="write-grid">
-      <article class="write-feature reveal">
-        <div class="write-meta">
-          <span class="write-badge" lang="ur" dir="rtl">ردِ دجالیت</span>
-          <span class="write-date">Latest writing · 19 December 2026</span>
+    <p class="art-count" id="artCount" aria-live="polite"></p>
+    <div class="art-grid" id="artGrid">
+      <article class="art-card art-feature" data-cat="رد الحاد" id="article-1">
+        <div class="art-cover" role="img" aria-label="اگر اللہ ہے تو نظر کیوں نہیں آتا؟ جو چیز آنکھ سے نہ دکھے، کیا وہ ہوتی ہی نہیں؟"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19"/></svg><span class="cov-cat" lang="ur" dir="rtl">رد الحاد</span><span class="cov-title" lang="ur" dir="rtl">اگر اللہ ہے تو نظر کیوں نہیں آتا؟ جو چیز آنکھ سے نہ دکھے، کیا وہ ہوتی ہی نہیں؟</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">رد الحاد</span>
+          <span class="art-sub" lang="ur" dir="rtl">رد الحاد — پوسٹ نمبر 10</span>
+          <time class="art-date" lang="ur" dir="rtl">19 دسمبر 2026، 8:28 PM</time>
         </div>
-        <h3 lang="ur" dir="rtl">ہر نبی نے امت کو کیوں ڈرایا؟</h3>
-        <p class="write-hadith" lang="ar" dir="rtl">مَا مِنْ نَبِيٍّ إِلَّا وَقَدْ أَنْذَرَ أُمَّتَهُ</p>
-        <p class="write-trans" lang="ur" dir="rtl">کوئی نبی ایسا نہیں جس نے اپنی امت کو نہ ڈرایا ہو</p>
-        <p class="write-cite">(مسلم شریف: 2933) · Sahih Muslim 2933</p>
-        <p class="en">Why did every prophet warn his nation? Read the full daily article — with its image — on Facebook, and follow the page so each day's new writing reaches you.</p>
-        <a class="btn btn-gold" href="https://www.facebook.com/100094519449892/posts/1039188112575161/?app=fbl" target="_blank" rel="noopener">Read the Full Writing on Facebook</a>
+        <h3 class="art-title" lang="ur" dir="rtl">اگر اللہ ہے تو نظر کیوں نہیں آتا؟ جو چیز آنکھ سے نہ دکھے، کیا وہ ہوتی ہی نہیں؟</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">آپ کو پتا ہے، آج کل یہ سوال سب سے زیادہ پوچھا جاتا ہے۔ کوئی نوجوان موبائل پر ویڈیو دیکھ کر کہتا ہے، اگر اللہ ہے تو دکھاؤ، سامنے لاؤ، پھر مانیں گے۔ سننے میں یہ بات بڑی سائنسی لگتی ہے، جیسے کہنے والا صرف ثبوت مانگ رہا ہو۔ مگر ذرا…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="ur" dir="rtl">رد الحاد — پوسٹ نمبر 10</p>
+          <p lang="ur" dir="rtl">ایمان افروز تحریریں</p>
+          <p lang="ur" dir="rtl">اگر اللہ ہے تو نظر کیوں نہیں آتا؟ جو چیز آنکھ سے نہ دکھے، کیا وہ ہوتی ہی نہیں؟</p>
+          <p lang="ur" dir="rtl">آپ کو پتا ہے، آج کل یہ سوال سب سے زیادہ پوچھا جاتا ہے۔ کوئی نوجوان موبائل پر ویڈیو دیکھ کر کہتا ہے، اگر اللہ ہے تو دکھاؤ، سامنے لاؤ، پھر مانیں گے۔ سننے میں یہ بات بڑی سائنسی لگتی ہے، جیسے کہنے والا صرف ثبوت مانگ رہا ہو۔ مگر ذرا ٹھہر کر سوچئے، کیا ہم واقعی صرف وہی چیز مانتے ہیں جو آنکھ سے نظر آئے؟</p>
+          <p lang="ur" dir="rtl">ابھی اسی وقت آپ کے کمرے میں ہوا بھری ہوئی ہے۔ آپ اسے دیکھ نہیں سکتے، مگر سانس لے رہے ہیں، اور اگر وہ رک جائے تو چند منٹ میں زندگی ختم ہو جائے۔ آپ کے موبائل میں اس وقت سگنل (Signal) آ رہے ہیں، وائی فائی (Wi-Fi) کی لہریں پورے کمرے میں پھیلی ہوئی ہیں، مگر آنکھ کو کچھ نظر نہیں آتا، پھر بھی آپ ویڈیو دیکھ رہے ہیں اور کسی کو یہ نہیں کہتے کہ سگنل نہیں ہے کیونکہ دکھائی نہیں دیتا۔ کششِ ثقل (Gravity) کو آج تک کسی نے آنکھ سے نہیں دیکھا، مگر ہر گرتی ہوئی چیز اس کا ثبوت دیتی ہے۔ آپ کی اپنی عقل، آپ کی محبت، آپ کا درد، آپ کی خوشی، ان میں سے کوئی چیز آنکھ سے نظر نہیں آتی، مگر ان سے زیادہ یقینی چیز آپ کی زندگی میں کوئی نہیں۔</p>
+          <p lang="ur" dir="rtl">تو اصول یہ نہیں ہے کہ جو نظر نہ آئے وہ ہوتا ہی نہیں۔ اصل اصول یہ ہے کہ ہر چیز کو جاننے کا طریقہ الگ ہوتا ہے۔ رنگ آنکھ سے معلوم ہوتا ہے، آواز کان سے، خوشبو ناک سے، اور ہوا اپنے اثر سے۔ جو آدمی کہے کہ میں آواز کو تب مانوں گا جب وہ مجھے نظر آئے گی، وہ سائنسی نہیں، وہ طریقہ ہی غلط چن رہا ہے۔ اللہ پاک کو جاننے کا طریقہ بھی اس کی نشانیاں ہیں، اس کی مخلوق ہے، اس کا کلام ہے، اور دل کی وہ گواہی ہے جو ہر انسان کے اندر رکھی گئی ہے۔</p>
+          <p lang="ur" dir="rtl">ایک اور بات بھی سمجھ لیجئے۔ ہماری آنکھ خود کتنی کمزور ہے۔ سورج کو ہم چند لمحے گھور کر نہیں دیکھ سکتے، آنکھیں چندھیا جاتی ہیں۔ حالانکہ سورج مخلوق ہے، محدود ہے۔ جو آنکھ ایک مخلوق کی روشنی برداشت نہیں کر سکتی، وہ خالق کو اس دنیا کی کمزور آنکھ سے دیکھنے کا مطالبہ کیسے کر سکتی ہے؟ یہ اللہ پاک کی کمی نہیں، ہماری آنکھ کی حد ہے۔ قرآن مجید شریف نے اسی حد کو صاف الفاظ میں بیان فرمایا ہے۔ سورۃ الانعام میں اللہ پاک فرماتا ہے:</p>
+          <p lang="ur" dir="rtl">لَّا تُدْرِكُهُ الْأَبْصَارُ وَهُوَ يُدْرِكُ الْأَبْصَارَ ۖ وَهُوَ اللَّطِيفُ الْخَبِيرُ</p>
+          <p lang="ur" dir="rtl">ترجمہ: نگاہیں اس کا احاطہ نہیں کر سکتیں، اور وہ سب نگاہوں کا احاطہ کیے ہوئے ہے، اور وہ نہایت لطف فرمانے والا، خوب خبر رکھنے والا ہے۔ (الانعام: 103)</p>
+          <p lang="ur" dir="rtl">غور کیجئے، لفظ ہے تُدْرِكُهُ، یعنی احاطہ کرنا، گھیر لینا، پوری طرح پا لینا۔ آیت یہ نہیں کہتی کہ اللہ پاک ہے ہی نہیں، آیت یہ کہتی ہے کہ مخلوق کی نگاہ اس ذات کا احاطہ نہیں کر سکتی جو ہر چیز سے بڑی ہے۔ جیسے ایک چھوٹا سا برتن پورے سمندر کو اپنے اندر نہیں سما سکتا، اس سے سمندر کا انکار نہیں ہوتا، برتن کی حد ظاہر ہوتی ہے۔ اور ساتھ فرمایا وَهُوَ يُدْرِكُ الْأَبْصَارَ، وہ سب نگاہوں کو دیکھ رہا ہے، یعنی ہم اسے نہیں دیکھ پا رہے مگر وہ ہمیں ہر لمحہ دیکھ رہا ہے۔ یہی احساس ایمان کی جان ہے۔</p>
+          <p lang="ur" dir="rtl">اور یہ بھی یاد رکھئے، اللہ پاک کسی مخلوق جیسا نہیں کہ اسے مخلوق کے پیمانے سے ناپا جائے۔ سورۃ الشوریٰ میں اللہ پاک فرماتا ہے:</p>
+          <p lang="ur" dir="rtl">لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ</p>
+          <p lang="ur" dir="rtl">ترجمہ: اس جیسی کوئی چیز نہیں، اور وہی سب کچھ سننے والا، سب کچھ دیکھنے والا ہے۔ (الشوریٰ: 11)</p>
+          <p lang="ur" dir="rtl">جب اس جیسی کوئی چیز ہے ہی نہیں، تو پھر یہ مطالبہ کیسا کہ وہ ہمیں ویسے ہی نظر آئے جیسے میز کرسی نظر آتی ہے؟ جو چیز نظر آنے والی مخلوق جیسی ہو، وہ خدا ہو ہی نہیں سکتی۔</p>
+          <p lang="ur" dir="rtl">اب سوال یہ ہے کہ پھر ایمان کس چیز کا نام ہے؟ قرآن مجید شریف نے ایمان والوں کی سب سے پہلی صفت ہی یہی بتائی ہے۔ سورۃ البقرہ میں اللہ پاک فرماتا ہے:</p>
+          <p lang="ur" dir="rtl">الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ</p>
+          <p lang="ur" dir="rtl">ترجمہ: جو غیب پر ایمان لاتے ہیں، اور نماز قائم کرتے ہیں، اور جو رزق ہم نے انہیں دیا ہے اس میں سے خرچ کرتے ہیں۔ (البقرہ: 3)</p>
+          <p lang="ur" dir="rtl">یُؤْمِنُونَ بِالْغَيْبِ، غیب پر ایمان۔ غیب کا مطلب اندھا یقین نہیں ہے، غیب کا مطلب ہے وہ حقیقت جو آنکھ سے اوجھل ہے مگر دلیل سے ثابت ہے۔ ہوا آنکھ سے اوجھل ہے، مگر دلیل سے ثابت ہے۔ اسی طرح اللہ پاک آنکھ سے اوجھل ہے، مگر اس کی نشانیاں ہر طرف پھیلی ہوئی ہیں۔ آسمان کی بلندی، زمین کا نظام، انسان کی اپنی بناوٹ، یہ سب اسی کی طرف اشارہ کرتے ہیں۔</p>
+          <p lang="ur" dir="rtl">نبی کریم ﷺ نے اسی کیفیت کو احسان کا نام دیا ہے۔ حضرت جبریل علیہ السلام کے سوال کے جواب میں آپ ﷺ نے فرمایا:</p>
+          <p lang="ur" dir="rtl">أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ</p>
+          <p lang="ur" dir="rtl">ترجمہ: احسان یہ ہے کہ تم اللہ کی عبادت اس طرح کرو گویا تم اسے دیکھ رہے ہو، اور اگر تم اسے نہیں دیکھ رہے تو یقین رکھو کہ وہ تمہیں دیکھ رہا ہے۔ (مسلم شریف: 8)</p>
+          <p lang="ur" dir="rtl">دیکھا آپ نے؟ یہاں بھی یہی بتایا گیا کہ اس دنیا میں بندہ اسے نہیں دیکھتا، مگر وہ بندے کو دیکھ رہا ہے۔ نماز میں کھڑے ہو کر ذرا یہ احساس دل میں لائیے کہ جس کے سامنے کھڑا ہوں وہ مجھے دیکھ رہا ہے، پھر نماز کا مزہ ہی بدل جاتا ہے۔ یہ وہ دیکھنا ہے جو آنکھ سے نہیں، دل سے ہوتا ہے۔</p>
+          <p lang="ur" dir="rtl">اور آخری بات سب سے خوبصورت ہے۔ یہ پردہ ہمیشہ نہیں رہے گا۔ اہلِ ایمان کے لیے وہ دن آئے گا جب دیدار نصیب ہوگا۔ سورۃ القیامہ میں اللہ پاک فرماتا ہے:</p>
+          <p lang="ur" dir="rtl">وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ ۝ إِلَىٰ رَبِّهَا نَاظِرَةٌ</p>
+          <p lang="ur" dir="rtl">ترجمہ: اس دن بہت سے چہرے تروتازہ ہوں گے، اپنے رب کی طرف دیکھ رہے ہوں گے۔ (القیامہ: 22-23)</p>
+          <p lang="ur" dir="rtl">اور نبی کریم ﷺ نے چودھویں رات کے چاند کی طرف دیکھ کر فرمایا:</p>
+          <p lang="ur" dir="rtl">إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ، لَا تُضَامُونَ فِي رُؤْيَتِهِ</p>
+          <p lang="ur" dir="rtl">ترجمہ: تم اپنے رب کو ضرور دیکھو گے جیسے تم اس چاند کو دیکھ رہے ہو، اس کے دیدار میں تمہیں کوئی دشواری نہیں ہوگی۔ (بخاری شریف: 7434)</p>
+          <p lang="ur" dir="rtl">یہ مثال دیدار کی وضاحت کی ہے، اللہ پاک کی ذات کی مشابہت کی نہیں، کیونکہ اس جیسی کوئی چیز نہیں۔ مطلب یہ ہے کہ جیسے چاند دیکھنے میں کوئی شک نہیں رہتا، ویسے ہی اس دن دیدار میں کوئی شک نہیں رہے گا۔ تو بات یہ نہیں کہ دیدار ہوگا ہی نہیں، بات یہ ہے کہ اس کا وقت مقرر ہے، اور وہ وقت آخرت ہے، جہاں آنکھ بھی اس قابل بنا دی جائے گی۔</p>
+          <p lang="ur" dir="rtl">خلاصہ یہ ہے۔ اول، جو چیز نظر نہ آئے اس کا نہ ہونا لازم نہیں آتا، ہوا، سگنل، کششِ ثقل اور خود ہماری عقل اس کی روزمرہ مثالیں ہیں۔ دوم، ہماری آنکھ خود محدود ہے، سورج کی روشنی بھی برداشت نہیں کر سکتی، تو خالق کو اس کمزور آنکھ سے دیکھنے کا مطالبہ آنکھ کی حد کو بھولنا ہے۔ سوم، قرآن مجید شریف فرماتا ہے کہ نگاہیں اس کا احاطہ نہیں کر سکتیں مگر وہ سب نگاہوں کو دیکھ رہا ہے، اور ایمان کی پہلی صفت ہی غیب پر ایمان ہے۔ چہارم، یہ پردہ عارضی ہے، آخرت میں اہلِ ایمان کو دیدار نصیب ہوگا، یہ قرآن مجید شریف اور حدیث شریف دونوں سے ثابت ہے۔</p>
+          <p lang="ur" dir="rtl">اگلی بار کوئی کہے کہ دکھاؤ تو مانیں گے، تو مسکرا کر صرف اتنا پوچھ لیجئے گا کہ ہوا دکھاؤ، عقل دکھاؤ، محبت دکھاؤ۔ جواب خود مل جائے گا کہ ماننے کے لیے ہر چیز کا نظر آنا شرط نہیں، دلیل کا ہونا شرط ہے۔ اور اللہ پاک کی دلیلیں تو ہر طرف بکھری ہوئی ہیں، بس دیکھنے والی آنکھ دل کی چاہیے۔</p>
+          <p lang="ur" dir="rtl">واللہ تعالیٰ اعلم</p>
+          <p lang="ur" dir="rtl">— حافظ نصیر الحق</p>
+          <p lang="en" dir="ltr" class="ltr-p">#RaddEIlhad</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/permalink.php?story_fbid=pfbid0HioXSREMTDprGXaYcNjekdDF8izbXzBYKEZLFv3zWaN7kKiiBEFJA47ssjfvkqT5l&amp;id=100094519449892" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=%D8%A7%DA%AF%D8%B1%20%D8%A7%D9%84%D9%84%DB%81%20%DB%81%DB%92%20%D8%AA%D9%88%20%D9%86%D8%B8%D8%B1%20%DA%A9%DB%8C%D9%88%DA%BA%20%D9%86%DB%81%DB%8C%DA%BA%20%D8%A2%D8%AA%D8%A7%D8%9F%20%D8%AC%D9%88%20%DA%86%DB%8C%D8%B2%20%D8%A2%D9%86%DA%A9%DA%BE%20%D8%B3%DB%92%20%D9%86%DB%81%20%D8%AF%DA%A9%DA%BE%DB%92%D8%8C%20%DA%A9%DB%8C%D8%A7%20%D9%88%DB%81%20%DB%81%D9%88%D8%AA%DB%8C%20%DB%81%DB%8C%20%D9%86%DB%81%DB%8C%DA%BA%D8%9F%0Ahttps%3A//www.facebook.com/permalink.php%3Fstory_fbid%3Dpfbid0HioXSREMTDprGXaYcNjekdDF8izbXzBYKEZLFv3zWaN7kKiiBEFJA47ssjfvkqT5l%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0HioXSREMTDprGXaYcNjekdDF8izbXzBYKEZLFv3zWaN7kKiiBEFJA47ssjfvkqT5l%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="اگر اللہ ہے تو نظر کیوں نہیں آتا؟ جو چیز آنکھ سے نہ دکھے، کیا وہ ہوتی ہی نہیں؟
+https://www.facebook.com/permalink.php?story_fbid=pfbid0HioXSREMTDprGXaYcNjekdDF8izbXzBYKEZLFv3zWaN7kKiiBEFJA47ssjfvkqT5l&amp;id=100094519449892">لنک کاپی کریں</button>
+        </div>
       </article>
-      <div class="write-side">
-        <article class="write-card reveal">
-          <h3>Follow the Daily Writings</h3>
-          <p class="ur-line" lang="ur" dir="rtl">روزانہ ایک نئی تحریر — تصویر کے ساتھ مکمل مضمون</p>
-          <p>A new post every day: ردِ دجالیت، ردِ الحاد، سیرت، قرآن and other subjects of Deen. Follow <b>Hafiz Naseer Ul Haq</b> on Facebook — the official page linked with Maarif Academy — and share each writing as sadaqah jariyah.</p>
-          <a class="btn btn-fb" href="https://facebook.com/people/Hafiz-Naseer-Ul-Haq/100094519449892/" target="_blank" rel="noopener">Open Facebook Page</a>
-        </article>
-        <article class="write-card reveal">
-          <h3>From Daily Posts to a Book</h3>
-          <p class="ur-line" lang="ur" dir="rtl">تحریریں کتاب کی صورت میں بھی محفوظ کی جا سکتی ہیں</p>
-          <p>Do you also write daily posts, articles or bayans? Maarif Academy can compile your writings — in Urdu, Pashto or English — into a beautiful, publishable book.</p>
-          <a class="btn btn-emerald" href="#book-inquiry">Compile My Writings Into a Book</a>
-        </article>
+      <article class="art-card" data-cat="عقیدہ" id="article-2">
+        <div class="art-cover cov-b" role="img" aria-label="Aqeedah Number 13 — Allah Azal Se Rab Aur Khaliq Hai"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.6 6.6 0 0 0 10 10z"/><path d="M17.5 3.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span class="cov-cat" lang="ur" dir="rtl">عقیدہ</span><span class="cov-title" lang="en" dir="ltr">Aqeedah Number 13 — Allah Azal Se Rab Aur Khaliq Hai</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">عقیدہ</span>
+          <span class="art-sub" lang="ur" dir="rtl">عقیدہ نمبر 13</span>
+          <time class="art-date" lang="ur" dir="rtl">19 دسمبر 2026، 7:30 PM</time>
+        </div>
+        <h3 class="art-title" lang="en" dir="ltr">Aqeedah Number 13 — Allah Azal Se Rab Aur Khaliq Hai</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">اللہ تعالیٰ کے لیے ربوبیت کی حقیقت ثابت تھی، حالانکہ کوئی مربوب (پرورش پانے والا) موجود نہ تھا؛ اور اس کے لیے خالق ہونے کی حقیقت ثابت تھی، حالانکہ کوئی مخلوق موجود نہ…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="en" dir="ltr" class="ltr-p">Aqeedah Number 13 — Allah Azal Se Rab Aur Khaliq Hai</p>
+          <p lang="ur" dir="rtl">عربی متن: لَهُ مَعْنَى الرُّبُوبِيَّةِ وَلا مَرْبُوبَ، وَمَعْنَى الخَالِقِ وَلا مَخْلُوقَ</p>
+          <p lang="ur" dir="rtl">اللہ تعالیٰ کے لیے ربوبیت کی حقیقت ثابت تھی، حالانکہ کوئی مربوب (پرورش پانے والا) موجود نہ تھا؛ اور اس کے لیے خالق ہونے کی حقیقت ثابت تھی، حالانکہ کوئی مخلوق موجود نہ تھی۔</p>
+          <p lang="ur" dir="rtl">قرآن مجید شریف: وَاللَّهُ الْغَنِيُّ وَأَنْتُمُ الْفُقَرَاءُ (سورۃ محمد، 47:38)</p>
+          <p lang="en" dir="ltr" class="ltr-p">Tarjuma: Aur Allah hi be-niyaz hai aur tum sab mohtaj ho.</p>
+          <p lang="ur" dir="rtl">(مفتاح العقائد — شرح متن عقیدہ طحاویہ سے)</p>
+          <p lang="ur" dir="rtl">واللہ تعالیٰ اعلم</p>
+          <p lang="en" dir="ltr" class="ltr-p">#AqeedahNumber13</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/permalink.php?story_fbid=pfbid02Lq7ER33CbfPSRYTi2aaHs3itjEuqfRzpE76Y8QtDhR8fLzNdF3gpdzxoe5oJAPSFl&amp;id=100094519449892" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=Aqeedah%20Number%2013%20%E2%80%94%20Allah%20Azal%20Se%20Rab%20Aur%20Khaliq%20Hai%0Ahttps%3A//www.facebook.com/permalink.php%3Fstory_fbid%3Dpfbid02Lq7ER33CbfPSRYTi2aaHs3itjEuqfRzpE76Y8QtDhR8fLzNdF3gpdzxoe5oJAPSFl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02Lq7ER33CbfPSRYTi2aaHs3itjEuqfRzpE76Y8QtDhR8fLzNdF3gpdzxoe5oJAPSFl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="Aqeedah Number 13 — Allah Azal Se Rab Aur Khaliq Hai
+https://www.facebook.com/permalink.php?story_fbid=pfbid02Lq7ER33CbfPSRYTi2aaHs3itjEuqfRzpE76Y8QtDhR8fLzNdF3gpdzxoe5oJAPSFl&amp;id=100094519449892">لنک کاپی کریں</button>
+        </div>
+      </article>
+      <article class="art-card" data-cat="ردِ دجالیت" id="article-3">
+        <div class="art-cover cov-c" role="img" aria-label="ہر نبی نے اپنی امت کو دجال سے کیوں ڈرایا؟"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.6v5.2c0 4.6-3 8-7 9.7-4-1.7-7-5.1-7-9.7V5.6z"/><path d="M9 11.6l2.1 2.1L15.4 9.4"/></svg><span class="cov-cat" lang="ur" dir="rtl">ردِ دجالیت</span><span class="cov-title" lang="ur" dir="rtl">ہر نبی نے اپنی امت کو دجال سے کیوں ڈرایا؟</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">ردِ دجالیت</span>
+          <span class="art-sub" lang="ur" dir="rtl">ردِ دجالیت — پوسٹ نمبر 2</span>
+          <time class="art-date" lang="ur" dir="rtl">19 دسمبر 2026، 5:59 PM</time>
+        </div>
+        <h3 class="art-title" lang="ur" dir="rtl">ہر نبی نے اپنی امت کو دجال سے کیوں ڈرایا؟</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">ایک گاؤں کے کنارے پرانا کنواں تھا۔ اوپر سے گھاس اگ آئی تھی، دیکھنے والے کو زمین ہی لگتی تھی۔ بزرگ ہر بچے کو ایک ہی بات کہتے تھے: ادھر قدم نہ رکھنا، نیچے گہرائی ہے۔ بچے بڑے ہوئے، ان کے بچے آئے، بات پھر دہرائی گئی۔ سوال یہ ہے کہ…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="ur" dir="rtl">ردِ دجالیت — پوسٹ نمبر 2</p>
+          <p lang="ur" dir="rtl">سلسلہ: ایمان افروز تحریریں</p>
+          <p lang="ur" dir="rtl">ہر نبی نے اپنی امت کو دجال سے کیوں ڈرایا؟</p>
+          <p lang="ur" dir="rtl">ایک گاؤں کے کنارے پرانا کنواں تھا۔ اوپر سے گھاس اگ آئی تھی، دیکھنے والے کو زمین ہی لگتی تھی۔ بزرگ ہر بچے کو ایک ہی بات کہتے تھے: ادھر قدم نہ رکھنا، نیچے گہرائی ہے۔ بچے بڑے ہوئے، ان کے بچے آئے، بات پھر دہرائی گئی۔ سوال یہ ہے کہ ایک ہی تنبیہ نسل در نسل کیوں دہرائی جاتی رہی؟ اس لیے کہ خطرہ ختم نہیں ہوا تھا، اور جو خطرہ سامنے نظر نہ آئے، اس کی خبر پہلے سے دل میں بٹھانی پڑتی ہے۔</p>
+          <p lang="ur" dir="rtl">دجال کے فتنے کی تنبیہ اس سے کہیں بڑی ہے، اور یہ تنبیہ کسی ایک زمانے کی نہیں ہے۔ نبی کریم ﷺ فرماتا ہے:</p>
+          <p lang="ur" dir="rtl">مَا مِنْ نَبِيٍّ إِلَّا وَقَدْ أَنْذَرَ أُمَّتَهُ الْأَعْوَرَ الْكَذَّابَ، أَلَا إِنَّهُ أَعْوَرُ، وَإِنَّ رَبَّكُمْ لَيْسَ بِأَعْوَرُ، وَمَكْتُوبٌ بَيْنَ عَيْنَيْهِ ك ف ر</p>
+          <p lang="ur" dir="rtl">ترجمہ: کوئی نبی ایسا نہیں گزرا جس نے اپنی امت کو کانے جھوٹے سے نہ ڈرایا ہو۔ خبردار! وہ کانا ہے، اور تمہارا رب کانا نہیں ہے، اور اس کی دونوں آنکھوں کے درمیان ک ف ر لکھا ہوگا۔ (مسلم شریف: 2933)</p>
+          <p lang="ur" dir="rtl">ذرا اس جملے کو ٹھہر کر پڑھیے: ہر نبی، اپنی امت کو۔</p>
+          <p lang="ur" dir="rtl">یعنی یہ خبر کسی ایک قوم کے لیے نہیں تھی۔ جس نبی کو بھی اللہ تعالیٰ نے بھیجا، اس نے اپنی امت کو اس فتنے سے خبردار کیا۔ اب سوال یہی ہے جو آج کی تحریر کا عنوان ہے: آخر کیوں؟ جو فتنہ آخری زمانے میں آنا تھا، اس کی تنبیہ اتنے پہلے سے، اتنی بار کیوں؟</p>
+          <p lang="ur" dir="rtl">پہلی وجہ یہ ہے کہ اس فتنے کا وقت کسی امت کو معلوم نہیں تھا۔</p>
+          <p lang="ur" dir="rtl">محدثین نے اس نکتے کو بیان کیا ہے کہ کسی نبی کو یہ متعین طور پر معلوم نہیں تھا کہ دجال اسی کی امت کے زمانے میں نکلے گا یا بعد میں، اس لیے ہر امت کو تیار رکھا گیا۔ یہ بات آج ہمارے لیے بھی سبق ہے۔ قیامت کی بڑی نشانیوں کا وقت اللہ تعالیٰ کے علم میں ہے۔ مومن کا کام تاریخ مقرر کرنا نہیں ہے، مومن کا کام ہر حال میں تیار رہنا ہے۔ جو آدمی یہ کہہ کر سو جائے کہ ابھی بہت دیر ہے، وہ اسی غفلت میں پڑتا ہے جس سے بچانے کے لیے تنبیہ دہرائی گئی تھی۔</p>
+          <p lang="ur" dir="rtl">دوسری وجہ یہ ہے کہ یہ فتنہ صرف جسم کا نہیں، عقیدے کا فتنہ ہے۔</p>
+          <p lang="ur" dir="rtl">دوسرے فتنے مال چھینتے ہیں، جان لیتے ہیں، گھر اجاڑتے ہیں۔ یہ فتنہ اس سے آگے کا ہے: وہ آدمی خدائی کا دعویٰ کرے گا۔ یعنی خطرہ یہ نہیں کہ کوئی طاقت ور آدمی ظلم کرے گا، خطرہ یہ ہے کہ کمزور ایمان والا اسے رب سمجھ بیٹھے گا۔ اسی لیے تنبیہ کے ساتھ پہچان بھی دی گئی: وہ کانا ہے، اور تمہارا رب کانا نہیں ہے۔</p>
+          <p lang="ur" dir="rtl">سوچیے، یہ جملہ کتنا سادہ ہے اور کتنا گہرا ہے۔ جو خود عیب والا ہے، وہ رب کیسے ہو سکتا ہے؟ رب ہر عیب سے پاک ہے۔ یہ ایک جملہ بچے کو بھی سمجھ آ سکتا ہے اور عالم کو بھی۔ اللہ تعالیٰ نے اپنے بندوں کو وہ دلیل دی جو ہر زمانے کا آدمی سمجھ سکے، چاہے وہ پڑھا لکھا ہو یا نہ ہو۔</p>
+          <p lang="ur" dir="rtl">تیسری وجہ حضرت نوح علیہ السلام کے ذکر سے سمجھ آتی ہے۔ نبی کریم ﷺ فرماتا ہے:</p>
+          <p lang="ur" dir="rtl">إِنِّي لَأُنْذِرُكُمُوهُ، مَا مِنْ نَبِيٍّ إِلَّا وَقَدْ أَنْذَرَهُ قَوْمَهُ، لَقَدْ أَنْذَرَهُ نُوحٌ قَوْمَهُ، وَلَكِنْ أَقُولُ لَكُمْ فِيهِ قَوْلًا لَمْ يَقُلْهُ نَبِيٌّ لِقَوْمِهِ، تَعَلَّمُوا أَنَّهُ أَعْوَرُ، وَأَنَّ اللَّهَ تَبَارَكَ وَتَعَالَى لَيْسَ بِأَعْوَرَ</p>
+          <p lang="ur" dir="rtl">ترجمہ: میں تمہیں اس سے ڈراتا ہوں۔ کوئی نبی ایسا نہیں جس نے اپنی قوم کو اس سے نہ ڈرایا ہو، حضرت نوح علیہ السلام نے بھی اپنی قوم کو اس سے ڈرایا تھا، لیکن میں تم سے اس کے بارے میں ایسی بات کہتا ہوں جو کسی نبی نے اپنی قوم سے نہیں کہی: جان لو کہ وہ کانا ہے، اور اللہ تبارک و تعالیٰ کانا نہیں ہے۔ (مسلم شریف: 2931)</p>
+          <p lang="ur" dir="rtl">حضرت نوح علیہ السلام کا زمانہ کتنا پرانا ہے، اس کا اندازہ بھی مشکل ہے۔ اتنے پرانے زمانے میں بھی یہ تنبیہ موجود تھی۔ اس سے معلوم ہوا کہ یہ فتنہ اللہ تعالیٰ کے علم میں ہمیشہ سے تھا، اور بندوں کو بچانے کا انتظام بھی ہمیشہ سے تھا۔ یہ اللہ تعالیٰ کی رحمت ہے کہ خطرہ آنے سے پہلے اس کی خبر دے دی گئی، اور خبر کے ساتھ پہچان بھی دے دی گئی۔</p>
+          <p lang="ur" dir="rtl">اور پھر نبی کریم ﷺ نے اس امت کو وہ بات خاص طور پر بتائی جو پہلے کسی نبی نے اپنی قوم سے اس طرح نہیں کہی تھی۔ کیوں؟ اس لیے کہ یہ آخری امت ہے، اور اسی امت کے زمانے میں یہ فتنہ ظاہر ہوگا۔ جس کے سامنے خطرہ قریب ہو، اسے تنبیہ بھی زیادہ کھول کر دی جاتی ہے۔ کنویں والے گاؤں کی مثال یاد کیجیے: جو بچہ کنویں کے قریب کھیلتا تھا، بزرگ اسے نام لے کر روکتے تھے۔</p>
+          <p lang="ur" dir="rtl">اب ایک اور بات دیکھئے۔ مسلم شریف ہی کی ایک اور روایت میں ہے کہ اس کی دونوں آنکھوں کے درمیان کافر لکھا ہوگا، پھر نبی کریم ﷺ نے اس کے حرف الگ الگ کر کے بتائے: ک ف ر، اور فرمایا کہ اسے ہر مسلمان پڑھ لے گا۔ (مسلم شریف: 2933)</p>
+          <p lang="ur" dir="rtl">یہاں ایک باریک بات ہے۔ پڑھنا عام طور پر پڑھے لکھے آدمی کا کام ہے، مگر یہاں فرمایا گیا کہ ہر مسلمان پڑھ لے گا۔ محدثین نے اس کی یہی شرح کی ہے کہ یہ لکھا ہوا ہونا حقیقت ہے، اور اللہ تعالیٰ مومن کو اس کی پہچان عطا فرما دے گا، چاہے وہ لکھنا پڑھنا جانتا ہو یا نہ جانتا ہو۔ یعنی حفاظت کا اصل ذریعہ ڈگری نہیں ہے، ایمان ہے۔ جس دل میں اللہ تعالیٰ کی پہچان راسخ ہوگی، وہ جھوٹے دعوے کو پہچان لے گا۔</p>
+          <p lang="ur" dir="rtl">آج کے زمانے میں اس کا سبق بالکل سامنے ہے۔ آج جھوٹ بھی چمک کے ساتھ آتا ہے۔ موبائل کی سکرین پر کوئی منظر، کوئی آواز، کوئی دعویٰ سامنے آتا ہے اور آدمی بغیر سوچے اسے سچ مان لیتا ہے۔ یہ اس بڑے فتنے کی مثال نہیں ہے، یہ صرف اتنا سمجھنے کی بات ہے کہ انسان دکھاوے سے کتنی جلدی متاثر ہوتا ہے۔ جب معمولی دھوکے پر یہ حال ہے تو اصل حفاظت یہی ہے کہ عقیدہ مضبوط ہو، رب کی پہچان دل میں بیٹھی ہو، اور ہر چمکتی چیز کو حق نہ سمجھا جائے۔</p>
+          <p lang="ur" dir="rtl">یہاں یہ احتیاط بھی لازم ہے کہ کسی زندہ شخص کو دجال کہنا یا ہر واقعے کو اسی فتنے سے جوڑ دینا درست نہیں ہے۔ نبیوں کی تنبیہ کا مقصد گھبراہٹ اور قیاس آرائی نہیں تھا، مقصد تیاری تھا۔ تیاری یہ ہے کہ نماز، ذکر، قرآن مجید شریف سے تعلق اور صحیح عقیدہ دل میں مضبوط ہو۔</p>
+          <p lang="ur" dir="rtl">خلاصہ یہ ہے:</p>
+          <p lang="ur" dir="rtl">اول، ہر نبی نے اپنی امت کو اس لیے ڈرایا کہ فتنے کا وقت متعین معلوم نہیں تھا، اس لیے ہر امت کو تیار رکھا گیا۔</p>
+          <p lang="ur" dir="rtl">دوم، یہ فتنہ عقیدے کا ہے، اس لیے پہچان بھی عقیدے کی دی گئی کہ وہ کانا ہے اور تمہارا رب کانا نہیں ہے۔</p>
+          <p lang="ur" dir="rtl">سوم، حضرت نوح علیہ السلام کے زمانے سے یہ تنبیہ چلی آ رہی ہے، اور نبی کریم ﷺ نے اس امت کو سب سے کھول کر بتایا، کیونکہ یہ آخری امت ہے۔</p>
+          <p lang="ur" dir="rtl">چہارم، اس کی پیشانی کا لکھا ہر مسلمان پڑھ لے گا، یعنی اصل حفاظت ایمان کی پہچان ہے۔</p>
+          <p lang="ur" dir="rtl">اللہ تعالیٰ ہمیں صحیح عقیدے پر ثابت قدم رکھے، ہمیں اور ہماری اولاد کو دجال کے فتنے سے محفوظ فرمائے، اور ہمیں حق کو پہچان کر اس پر چلنے کی توفیق عطا فرمائے۔ آمین۔</p>
+          <p lang="ur" dir="rtl">واللہ تعالیٰ اعلم</p>
+          <p lang="ur" dir="rtl">حافظ نصیر الحق</p>
+          <p lang="en" dir="ltr" class="ltr-p">#Dajjal</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/100094519449892/posts/1039188112575161/?app=fbl" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=%DB%81%D8%B1%20%D9%86%D8%A8%DB%8C%20%D9%86%DB%92%20%D8%A7%D9%BE%D9%86%DB%8C%20%D8%A7%D9%85%D8%AA%20%DA%A9%D9%88%20%D8%AF%D8%AC%D8%A7%D9%84%20%D8%B3%DB%92%20%DA%A9%DB%8C%D9%88%DA%BA%20%DA%88%D8%B1%D8%A7%DB%8C%D8%A7%D8%9F%0Ahttps%3A//www.facebook.com/100094519449892/posts/1039188112575161/%3Fapp%3Dfbl" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2F100094519449892%2Fposts%2F1039188112575161%2F%3Fapp%3Dfbl" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="ہر نبی نے اپنی امت کو دجال سے کیوں ڈرایا؟
+https://www.facebook.com/100094519449892/posts/1039188112575161/?app=fbl">لنک کاپی کریں</button>
+        </div>
+      </article>
+      <article class="art-card" data-cat="فقہ و مسائل" id="article-4">
+        <div class="art-cover" role="img" aria-label="Khoon Nikalne Se Wudu Toot Jata Hai?"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v13M6 20h12M12 6H5m7 0h7M5 6l-2.2 5a3.4 3.4 0 0 0 4.4 0L5 6zm14 0l-2.2 5a3.4 3.4 0 0 0 4.4 0L19 6z"/></svg><span class="cov-cat" lang="ur" dir="rtl">فقہ و مسائل</span><span class="cov-title" lang="en" dir="ltr">Khoon Nikalne Se Wudu Toot Jata Hai?</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">فقہ و مسائل</span>
+          <span class="art-sub" lang="ur" dir="rtl">فقہ و مسائل</span>
+          <time class="art-date" lang="ur" dir="rtl">19 دسمبر 2026، 5:00 PM</time>
+        </div>
+        <h3 class="art-title" lang="en" dir="ltr">Khoon Nikalne Se Wudu Toot Jata Hai?</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">جواب: اگر خون نکل کر بہہ پڑے، یعنی اپنی جگہ سے بہہ کر اس جگہ تک پہنچ جائے جسے وضو یا غسل میں دھونا فرض ہے، تو وضو ٹوٹ جاتا ہے۔ ناک سے خون بہہ کر نکل آئے تو بھی یہی حکم ہے۔ البتہ اگر صرف معمولی سا دھبہ اوپر آ جائے اور خون بہے…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="en" dir="ltr" class="ltr-p">Khoon Nikalne Se Wudu Toot Jata Hai?</p>
+          <p lang="ur" dir="rtl">سوال: کیا جسم یا ناک سے خون نکلنے سے وضو ٹوٹ جاتا ہے؟</p>
+          <p lang="ur" dir="rtl">جواب: اگر خون نکل کر بہہ پڑے، یعنی اپنی جگہ سے بہہ کر اس جگہ تک پہنچ جائے جسے وضو یا غسل میں دھونا فرض ہے، تو وضو ٹوٹ جاتا ہے۔ ناک سے خون بہہ کر نکل آئے تو بھی یہی حکم ہے۔ البتہ اگر صرف معمولی سا دھبہ اوپر آ جائے اور خون بہے نہیں، تو اس سے وضو نہیں ٹوٹتا۔ خون رک جائے تو نیا وضو کر کے نماز پڑھیں۔</p>
+          <p lang="ur" dir="rtl">• خون بہہ کر نکلے تو وضو ٹوٹ جاتا ہے۔</p>
+          <p lang="ur" dir="rtl">• صرف دھبہ آئے، بہے نہیں تو وضو نہیں ٹوٹتا۔</p>
+          <p lang="ur" dir="rtl">• ناک سے بہہ کر آئے تو بھی وضو ٹوٹے گا۔</p>
+          <p lang="ur" dir="rtl">• خون رک جائے تو نیا وضو کر کے نماز پڑھیں۔</p>
+          <p lang="ur" dir="rtl">واللہ تعالیٰ اعلم</p>
+          <p lang="en" dir="ltr" class="ltr-p">#KhoonSeWudu</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/permalink.php?story_fbid=pfbid02kWkbtxTMnyr3v9uunvBvXTki7NdGvPJXre9gth84MkqDvsBved5fLkC4nS9TZgjsl&amp;id=100094519449892" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=Khoon%20Nikalne%20Se%20Wudu%20Toot%20Jata%20Hai%3F%0Ahttps%3A//www.facebook.com/permalink.php%3Fstory_fbid%3Dpfbid02kWkbtxTMnyr3v9uunvBvXTki7NdGvPJXre9gth84MkqDvsBved5fLkC4nS9TZgjsl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02kWkbtxTMnyr3v9uunvBvXTki7NdGvPJXre9gth84MkqDvsBved5fLkC4nS9TZgjsl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="Khoon Nikalne Se Wudu Toot Jata Hai?
+https://www.facebook.com/permalink.php?story_fbid=pfbid02kWkbtxTMnyr3v9uunvBvXTki7NdGvPJXre9gth84MkqDvsBved5fLkC4nS9TZgjsl&amp;id=100094519449892">لنک کاپی کریں</button>
+        </div>
+      </article>
+      <article class="art-card" data-cat="رد الحاد" id="article-5">
+        <div class="art-cover cov-b" role="img" aria-label="الحاد اب کتاب میں نہیں، آپ کی جیب میں ہے — موبائل نے شک کو گھر گھر کیسے پہنچایا؟"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19"/></svg><span class="cov-cat" lang="ur" dir="rtl">رد الحاد</span><span class="cov-title" lang="ur" dir="rtl">الحاد اب کتاب میں نہیں، آپ کی جیب میں ہے — موبائل نے شک کو گھر گھر کیسے پہنچایا؟</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">رد الحاد</span>
+          <span class="art-sub" lang="ur" dir="rtl">رد الحاد — پوسٹ نمبر 9</span>
+          <time class="art-date" lang="ur" dir="rtl">18 دسمبر 2026، 8:28 PM</time>
+        </div>
+        <h3 class="art-title" lang="ur" dir="rtl">الحاد اب کتاب میں نہیں، آپ کی جیب میں ہے — موبائل نے شک کو گھر گھر کیسے پہنچایا؟</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">آپ کو پتا ہے، پہلے زمانے میں الحاد کی کتاب حاصل کرنا بھی مشکل تھا۔ بڑے شہر کی لائبریری جانا پڑتا تھا، استاد سے بحث کرنی پڑتی تھی۔ آج حال یہ ہے کہ ایک نوجوان رات کو بستر پر لیٹا موبائل چلا رہا ہوتا ہے، اور تیس سیکنڈ کی ایک ویڈیو…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="ur" dir="rtl">رد الحاد — پوسٹ نمبر 9</p>
+          <p lang="ur" dir="rtl">ایمان افروز تحریریں</p>
+          <p lang="ur" dir="rtl">الحاد اب کتاب میں نہیں، آپ کی جیب میں ہے — موبائل نے شک کو گھر گھر کیسے پہنچایا؟</p>
+          <p lang="ur" dir="rtl">آپ کو پتا ہے، پہلے زمانے میں الحاد کی کتاب حاصل کرنا بھی مشکل تھا۔ بڑے شہر کی لائبریری جانا پڑتا تھا، استاد سے بحث کرنی پڑتی تھی۔ آج حال یہ ہے کہ ایک نوجوان رات کو بستر پر لیٹا موبائل چلا رہا ہوتا ہے، اور تیس سیکنڈ کی ایک ویڈیو اس کے دل میں وہ سوال ڈال دیتی ہے جس کا جواب اس نے کبھی کسی سے پوچھا ہی نہیں ہوتا۔ سوال برا نہیں ہوتا، مگر سوال کے ساتھ جواب نہیں ہوتا، صرف طنز ہوتا ہے، ہنسی ہوتی ہے، اور نیچے ہزاروں لوگوں کی تالیاں ہوتی ہیں۔ یہی آج کے الحاد کی اصل طاقت ہے، دلیل نہیں، ماحول۔</p>
+          <p lang="ur" dir="rtl">پچھلی تحریروں میں ہم نے دیکھا کہ الحاد یونان سے چلا، یورپ میں بھڑکا، ڈارون کے نام پر سائنس کا لباس پہنا، اور مارکس کے نام پر ریاست بن گیا۔ آج تاریخ کا آخری باب ہے، جب الحاد کتابوں اور ریاستوں سے نکل کر سوشل میڈیا (Social Media) کے ذریعے ہر نوجوان کی جیب تک پہنچ گیا۔</p>
+          <p lang="ur" dir="rtl">اس نئے دور کی شروعات اس صدی کے آغاز میں ہوئی۔ 2004ء میں سیم ہیرس کی کتاب آئی، 2006ء میں رچرڈ ڈاکنز کی کتاب «خدا کا وہم» (The God Delusion) چھپی جو مہینوں سب سے زیادہ بکنے والی کتابوں میں رہی، اور 2007ء میں کرسٹوفر ہچنز کی کتاب آئی جس کا دعویٰ تھا کہ مذہب ہر چیز کو زہر آلود کر دیتا ہے۔ ان چار مصنفوں کو «نیا الحاد» (New Atheism) کہا گیا۔ پرانے ملحد خاموش رہتے تھے، یہ نئے ملحد اعلان کرتے تھے کہ مذہب صرف غلط نہیں، نقصان دہ بھی ہے، اس لیے اس کا مذاق اڑانا اور اسے ختم کرنا ضروری ہے۔</p>
+          <p lang="ur" dir="rtl">مگر اصل انقلاب کتابوں سے نہیں آیا، انٹرنیٹ سے آیا۔ پہلے شک کے لیے فلسفی بننا پڑتا تھا، اب صرف اکاؤنٹ بنانا پڑتا ہے۔ آج ایک گمنام صفحہ ایک آیت کا آدھا حصہ کاٹ کر لگاتا ہے، نیچے طنزیہ جملہ لکھتا ہے، اور ہزاروں نوجوان اسے آگے بھیج دیتے ہیں۔ نہ کسی نے اصل آیت پڑھی، نہ سیاق دیکھا، نہ ترجمہ جانچا۔ الگورتھم (Algorithm) بھی اسی چیز کو آگے بڑھاتا ہے جس پر غصہ آئے یا ہنسی آئے، کیونکہ اسی سے لوگ زیادہ دیر اسکرین پر رکتے ہیں۔ یعنی آج شک دلیل کی طاقت سے نہیں پھیلتا، شور کی طاقت سے پھیلتا ہے۔</p>
+          <p lang="ur" dir="rtl">ذرا اپنے آپ سے پوچھئے۔ آخری بار جب آپ کے دل میں کوئی مذہبی سوال اٹھا تھا، تو وہ سوال آپ نے خود سوچ کر اٹھایا تھا، یا کسی ویڈیو نے آپ کے ذہن میں ڈالا تھا؟ اور اس سوال کا جواب تلاش کرنے آپ کہاں گئے تھے، کسی عالم کے پاس، کسی کتاب کی طرف، یا صرف کمنٹوں میں ہنسنے والوں کے ساتھ کھڑے ہو گئے تھے؟ یہی وہ جگہ ہے جہاں آج کا نوجوان پھنستا ہے۔ سوال اس کا اپنا نہیں ہوتا، جواب تلاش کرنے کی محنت بھی اس کی اپنی نہیں ہوتی، مگر شک اس کے دل میں اپنا گھر بنا لیتا ہے۔</p>
+          <p lang="ur" dir="rtl">قرآن مجید شریف نے اسی بیماری کا علاج چودہ سو سال پہلے بتا دیا تھا۔ سورۃ الحجرات میں اللہ پاک فرماتا ہے:</p>
+          <p lang="ur" dir="rtl">يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَن تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ</p>
+          <p lang="ur" dir="rtl">ترجمہ: اے ایمان والو! اگر کوئی فاسق تمہارے پاس کوئی خبر لائے تو خوب تحقیق کر لیا کرو، کہیں ایسا نہ ہو کہ تم نادانی میں کسی قوم کو نقصان پہنچا بیٹھو، پھر اپنے کیے پر پچھتاتے رہ جاؤ۔ (الحجرات: 6)</p>
+          <p lang="ur" dir="rtl">غور کیجئے، لفظ ہے فَتَبَيَّنُوا، یعنی پہلے واضح کر لو، جانچ لو، پھر آگے بڑھو۔ آج کا سوشل میڈیا اس کے بالکل الٹ سکھاتا ہے، پہلے آگے بھیجو، سوچنا بعد میں۔ اور سورۃ الاسراء میں اللہ پاک فرماتا ہے:</p>
+          <p lang="ur" dir="rtl">وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۚ إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا</p>
+          <p lang="ur" dir="rtl">ترجمہ: اور اس بات کے پیچھے نہ پڑو جس کا تمہیں علم نہیں، بے شک کان، آنکھ اور دل، ان سب سے پوچھ ہوگی۔ (الاسراء: 36)</p>
+          <p lang="ur" dir="rtl">دیکھا آپ نے؟ کان نے کیا سنا، آنکھ نے کیا دیکھا، دل نے کیا مانا، تینوں کا حساب ہوگا۔ موبائل کی اسکرین پر گزرنے والی ہر ویڈیو بے حساب نہیں گزرتی۔ اور نبی کریم ﷺ نے اسی اصول کو ایک جملے میں سمیٹ دیا۔ آپ ﷺ نے فرمایا:</p>
+          <p lang="ur" dir="rtl">كَفَىٰ بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ</p>
+          <p lang="ur" dir="rtl">ترجمہ: آدمی کے جھوٹا ہونے کے لیے یہی کافی ہے کہ وہ ہر سنی سنائی بات آگے بیان کر دے۔ (مسلم شریف، مقدمہ: 5)</p>
+          <p lang="ur" dir="rtl">یہ حدیث آج کے فارورڈ (Forward) والے دور کے لیے آئینہ ہے۔ جو بات تحقیق کے بغیر آگے بھیجی، وہ جھوٹ میں شمار ہو سکتی ہے، چاہے بھیجنے والے کی نیت مذاق ہی کیوں نہ ہو۔</p>
+          <p lang="ur" dir="rtl">اب ایک اور بات سمجھئے۔ نیا الحاد کہتا ہے کہ سائنس نے خدا کی ضرورت ختم کر دی۔ مگر سائنس یہ بتاتی ہے کہ چیز کیسے ہوتی ہے، یہ نہیں بتاتی کہ چیز کیوں ہے اور اس کا بنانے والا کون ہے۔ موبائل کیسے بنتا ہے، یہ انجینئر بتا سکتا ہے، مگر موبائل خود بخود بن گیا، یہ کوئی عقل مند نہیں کہتا۔ کائنات کا نظام موبائل سے کہیں بڑا اور کہیں زیادہ باریک ہے۔ اسی لیے قرآن مجید شریف بار بار کہتا ہے کہ نشانیاں دیکھو اور سوچو، آنکھ بند کر کے نہ مانو اور آنکھ بند کر کے انکار بھی نہ کرو۔</p>
+          <p lang="ur" dir="rtl">اور آخری بات دل کی ہے۔ آج کا نوجوان اصل میں خدا سے ناراض نہیں ہوتا، وہ اکثر لوگوں کے رویے سے ناراض ہوتا ہے، کسی کی سختی سے، کسی کے دوغلے پن سے، اپنی زندگی کی تکلیف سے۔ پھر سوشل میڈیا اس ناراضی کو خدا کے انکار کا نام دے دیتا ہے۔ مگر دل کی بے چینی انکار سے ختم نہیں ہوتی۔ سورۃ الرعد میں اللہ پاک فرماتا ہے:</p>
+          <p lang="ur" dir="rtl">الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</p>
+          <p lang="ur" dir="rtl">ترجمہ: جو لوگ ایمان لائے اور ان کے دل اللہ کے ذکر سے مطمئن ہوتے ہیں، سن لو! اللہ کے ذکر ہی سے دلوں کو اطمینان ملتا ہے۔ (الرعد: 28)</p>
+          <p lang="ur" dir="rtl">خلاصہ یہ ہے۔ اول، نیا الحاد کتابوں سے شروع ہوا مگر سوشل میڈیا نے اسے ہر جیب تک پہنچا دیا، اور اس کی طاقت دلیل نہیں، شور اور طنز ہے۔ دوم، آج کا شک اکثر اپنا سوچا ہوا نہیں ہوتا، ویڈیو کا ڈالا ہوا ہوتا ہے، اور جواب تلاش کیے بغیر دل میں بیٹھ جاتا ہے۔ سوم، قرآن مجید شریف کا اصول تحقیق ہے، فَتَبَيَّنُوا، اور ہر سنی بات آگے بھیجنا جھوٹ کے برابر ہو سکتا ہے۔ چہارم، دل کا اطمینان انکار میں نہیں، اللہ پاک کے ذکر میں ہے۔</p>
+          <p lang="ur" dir="rtl">اس کے ساتھ الحاد کی تاریخ کا سلسلہ مکمل ہوا۔ اگلی تحریروں میں ہم ایک ایک اعتراض کو سامنے رکھ کر اس کا مدلل جواب دیں گے، ان شاء اللہ۔ آج کے لیے بس اتنا یاد رکھئے، موبائل آپ کے ہاتھ میں ہے، مگر آپ کا دل کسی الگورتھم کے حوالے نہ کیجئے۔</p>
+          <p lang="ur" dir="rtl">واللہ تعالیٰ اعلم</p>
+          <p lang="ur" dir="rtl">— حافظ نصیر الحق</p>
+          <p lang="en" dir="ltr" class="ltr-p">#RaddEIlhad</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/permalink.php?story_fbid=pfbid0RHcHYjkoeHWsYeCvHPBHbDe7qkpcTHFCSiXirMyK25pTkF6HxTrY25ZfDEq3iuqyl&amp;id=100094519449892" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%20%D8%A7%D8%A8%20%DA%A9%D8%AA%D8%A7%D8%A8%20%D9%85%DB%8C%DA%BA%20%D9%86%DB%81%DB%8C%DA%BA%D8%8C%20%D8%A2%D9%BE%20%DA%A9%DB%8C%20%D8%AC%DB%8C%D8%A8%20%D9%85%DB%8C%DA%BA%20%DB%81%DB%92%20%E2%80%94%20%D9%85%D9%88%D8%A8%D8%A7%D8%A6%D9%84%20%D9%86%DB%92%20%D8%B4%DA%A9%20%DA%A9%D9%88%20%DA%AF%DA%BE%D8%B1%20%DA%AF%DA%BE%D8%B1%20%DA%A9%DB%8C%D8%B3%DB%92%20%D9%BE%DB%81%D9%86%DA%86%D8%A7%DB%8C%D8%A7%D8%9F%0Ahttps%3A//www.facebook.com/permalink.php%3Fstory_fbid%3Dpfbid0RHcHYjkoeHWsYeCvHPBHbDe7qkpcTHFCSiXirMyK25pTkF6HxTrY25ZfDEq3iuqyl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0RHcHYjkoeHWsYeCvHPBHbDe7qkpcTHFCSiXirMyK25pTkF6HxTrY25ZfDEq3iuqyl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="الحاد اب کتاب میں نہیں، آپ کی جیب میں ہے — موبائل نے شک کو گھر گھر کیسے پہنچایا؟
+https://www.facebook.com/permalink.php?story_fbid=pfbid0RHcHYjkoeHWsYeCvHPBHbDe7qkpcTHFCSiXirMyK25pTkF6HxTrY25ZfDEq3iuqyl&amp;id=100094519449892">لنک کاپی کریں</button>
+        </div>
+      </article>
+      <article class="art-card" data-cat="عقیدہ" id="article-6">
+        <div class="art-cover cov-c" role="img" aria-label="Aqeedah Number 12 — Allah Khaliq Aur Bari Azal Se Hai"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.6 6.6 0 0 0 10 10z"/><path d="M17.5 3.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span class="cov-cat" lang="ur" dir="rtl">عقیدہ</span><span class="cov-title" lang="en" dir="ltr">Aqeedah Number 12 — Allah Khaliq Aur Bari Azal Se Hai</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">عقیدہ</span>
+          <span class="art-sub" lang="ur" dir="rtl">عقیدہ نمبر 12</span>
+          <time class="art-date" lang="ur" dir="rtl">18 دسمبر 2026، 7:30 PM</time>
+        </div>
+        <h3 class="art-title" lang="en" dir="ltr">Aqeedah Number 12 — Allah Khaliq Aur Bari Azal Se Hai</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">عربی متن: لَيْسَ بَعْدَ خَلْقِ الْخَلْقِ اسْتَفَادَ اسْمَ الْخَالِقِ، وَلَا بِإِحْدَاثِهِ الْبَرِيَّةَ اسْتَفَادَ اسْمَ…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="en" dir="ltr" class="ltr-p">Aqeedah Number 12 — Allah Khaliq Aur Bari Azal Se Hai</p>
+          <p lang="ur" dir="rtl">عربی متن: لَيْسَ بَعْدَ خَلْقِ الْخَلْقِ اسْتَفَادَ اسْمَ الْخَالِقِ، وَلَا بِإِحْدَاثِهِ الْبَرِيَّةَ اسْتَفَادَ اسْمَ الْبَارِئِ</p>
+          <p lang="ur" dir="rtl">اللہ تعالیٰ نے مخلوق کو پیدا کرنے کے بعد «خالق» کا نام نیا حاصل نہیں کیا، اور نہ مخلوق کو وجود میں لا کر «باری» کا نام نیا پایا؛ بلکہ یہ دونوں نام اس کے لیے ازل سے ثابت تھے۔</p>
+          <p lang="ur" dir="rtl">قرآن مجید شریف: هُوَ اللَّهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ (سورۃ الحشر، 59:24)</p>
+          <p lang="en" dir="ltr" class="ltr-p">Tarjuma: Wahi Allah hai, paida karne wala, jaan daalne wala, soorat banane wala.</p>
+          <p lang="ur" dir="rtl">(مفتاح العقائد — شرح متن عقیدہ طحاویہ سے)</p>
+          <p lang="ur" dir="rtl">واللہ تعالیٰ اعلم</p>
+          <p lang="en" dir="ltr" class="ltr-p">#AqeedahNumber12</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/permalink.php?story_fbid=pfbid07cEcPtYqBPEc5snoRNBjAPwoY7nnuFhHTgcvYyceqS8cEAtrfs1D43gB1Dnrn79El&amp;id=100094519449892" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=Aqeedah%20Number%2012%20%E2%80%94%20Allah%20Khaliq%20Aur%20Bari%20Azal%20Se%20Hai%0Ahttps%3A//www.facebook.com/permalink.php%3Fstory_fbid%3Dpfbid07cEcPtYqBPEc5snoRNBjAPwoY7nnuFhHTgcvYyceqS8cEAtrfs1D43gB1Dnrn79El%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid07cEcPtYqBPEc5snoRNBjAPwoY7nnuFhHTgcvYyceqS8cEAtrfs1D43gB1Dnrn79El%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="Aqeedah Number 12 — Allah Khaliq Aur Bari Azal Se Hai
+https://www.facebook.com/permalink.php?story_fbid=pfbid07cEcPtYqBPEc5snoRNBjAPwoY7nnuFhHTgcvYyceqS8cEAtrfs1D43gB1Dnrn79El&amp;id=100094519449892">لنک کاپی کریں</button>
+        </div>
+      </article>
+      <article class="art-card" data-cat="قرآن پاک و سیرت" id="article-7">
+        <div class="art-cover" role="img" aria-label="Ayat Al-Kursi — Allah Ki Hifazat Wali Aayat"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 4.8 7 4.3 4 5v13c3-.7 6-.2 8 1.5 2-1.7 5-2.2 8-1.5V5c-3-.7-6-.2-8 1.5z"/><path d="M12 6.5v13"/></svg><span class="cov-cat" lang="ur" dir="rtl">قرآن پاک و سیرت</span><span class="cov-title" lang="en" dir="ltr">Ayat Al-Kursi — Allah Ki Hifazat Wali Aayat</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">قرآن پاک و سیرت</span>
+          <span class="art-sub" lang="ur" dir="rtl">قرآن کریم (ویڈیو ریل)</span>
+          <time class="art-date" lang="ur" dir="rtl">18 دسمبر 2026، 7:01 PM</time>
+        </div>
+        <h3 class="art-title" lang="en" dir="ltr">Ayat Al-Kursi — Allah Ki Hifazat Wali Aayat</h3>
+        <p class="art-excerpt" lang="en" dir="ltr">Sunein Ayat Al-Kursi ki tilawat Urdu tarjumay ke saath. Allah Ta&#x27;ala hum sab ko apni hifazat mein rakhe.…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="en" dir="ltr" class="ltr-p">Ayat Al-Kursi — Allah Ki Hifazat Wali Aayat ✨</p>
+          <p lang="en" dir="ltr" class="ltr-p">Sunein Ayat Al-Kursi ki tilawat Urdu tarjumay ke saath. Allah Ta&#x27;ala hum sab ko apni hifazat mein rakhe. Ameen.</p>
+          <p lang="en" dir="ltr" class="ltr-p">Share karein taake doosron ko bhi faida ho.</p>
+          <p lang="ur" dir="rtl">واللہ تعالیٰ اعلم</p>
+          <p lang="en" dir="ltr" class="ltr-p">#AyatAlKursi</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/reel/1423399162987478/" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=Ayat%20Al-Kursi%20%E2%80%94%20Allah%20Ki%20Hifazat%20Wali%20Aayat%0Ahttps%3A//www.facebook.com/reel/1423399162987478/" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Freel%2F1423399162987478%2F" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="Ayat Al-Kursi — Allah Ki Hifazat Wali Aayat
+https://www.facebook.com/reel/1423399162987478/">لنک کاپی کریں</button>
+        </div>
+      </article>
+      <article class="art-card" data-cat="قرآن پاک و سیرت" id="article-8">
+        <div class="art-cover cov-b" role="img" aria-label="طاقت ہاتھ میں ہو تو معاف کرنا سب سے مشکل کیوں ہوتا ہے؟"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 4.8 7 4.3 4 5v13c3-.7 6-.2 8 1.5 2-1.7 5-2.2 8-1.5V5c-3-.7-6-.2-8 1.5z"/><path d="M12 6.5v13"/></svg><span class="cov-cat" lang="ur" dir="rtl">قرآن پاک و سیرت</span><span class="cov-title" lang="ur" dir="rtl">طاقت ہاتھ میں ہو تو معاف کرنا سب سے مشکل کیوں ہوتا ہے؟</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">قرآن پاک و سیرت</span>
+          <span class="art-sub" lang="ur" dir="rtl">قرآن پاک و سیرت — پوسٹ نمبر 2</span>
+          <time class="art-date" lang="ur" dir="rtl">18 دسمبر 2026، 6:00 PM</time>
+        </div>
+        <h3 class="art-title" lang="ur" dir="rtl">طاقت ہاتھ میں ہو تو معاف کرنا سب سے مشکل کیوں ہوتا ہے؟</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">ایک آدمی برسوں آپ کو ستاتا رہا ہو۔ گھر سے نکالا ہو۔ آپ کے ساتھیوں کو تکلیف دی ہو۔ آپ کے خلاف جنگیں لڑی ہوں۔ پھر ایک دن حالات بدل جائیں۔ وہی آدمی آپ کے سامنے کھڑا ہو، بے بس، اور فیصلہ آپ کے ہاتھ میں…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="ur" dir="rtl">قرآن پاک و سیرت — پوسٹ نمبر 2</p>
+          <p lang="ur" dir="rtl">سلسلہ: ایمان افروز تحریریں</p>
+          <p lang="ur" dir="rtl">طاقت ہاتھ میں ہو تو معاف کرنا سب سے مشکل کیوں ہوتا ہے؟</p>
+          <p lang="ur" dir="rtl">ذرا ایک منظر آنکھوں کے سامنے لائیے۔</p>
+          <p lang="ur" dir="rtl">ایک آدمی برسوں آپ کو ستاتا رہا ہو۔ گھر سے نکالا ہو۔ آپ کے ساتھیوں کو تکلیف دی ہو۔ آپ کے خلاف جنگیں لڑی ہوں۔ پھر ایک دن حالات بدل جائیں۔ وہی آدمی آپ کے سامنے کھڑا ہو، بے بس، اور فیصلہ آپ کے ہاتھ میں ہو۔</p>
+          <p lang="ur" dir="rtl">اس لمحے دل کیا کہتا ہے؟</p>
+          <p lang="ur" dir="rtl">دل کہتا ہے: آج حساب برابر کرو۔ آج پرانا زخم تازہ کرو۔ آج اسے وہی چکھاؤ جو اس نے چکھایا تھا۔</p>
+          <p lang="ur" dir="rtl">یہ انسان کی فطرت ہے۔ انتقام (Revenge) دل کو وقتی ٹھنڈک دیتا ہے۔ مگر سیرت کا سب سے روشن باب وہ ہے جہاں طاقت پوری تھی، موقع پورا تھا، پرانے زخم بھی تازہ تھے، اور پھر بھی زبان سے بدلے کا لفظ نہیں نکلا، معافی کا اعلان نکلا۔</p>
+          <p lang="ur" dir="rtl">فتح مکہ کا دن تھا۔</p>
+          <p lang="ur" dir="rtl">وہی مکہ، جہاں سے نبی کریم ﷺ کو نکلنا پڑا تھا۔ وہی قریش، جن کی مخالفت نے برسوں چین نہیں لینے دیا تھا۔ آج نبی کریم ﷺ فاتح کی حیثیت سے داخل ہوئے تھے۔ سامنے وہ لوگ تھے جو کل تک دشمن تھے، آج منتظر تھے کہ ان کے ساتھ کیا ہوگا۔</p>
+          <p lang="ur" dir="rtl">سیرت ابن ہشام میں یہ منظر نقل ہوا ہے کہ نبی کریم ﷺ نے قریش سے فرمایا:</p>
+          <p lang="ur" dir="rtl">يَا مَعْشَرَ قُرَيْشٍ، مَا تَرَوْنَ أَنِّي فَاعِلٌ فِيكُمْ؟ قَالُوا: خَيْرًا، أَخٌ كَرِيمٌ، وَابْنُ أَخٍ كَرِيمٍ، قَالَ: اذْهَبُوا فَأَنْتُمْ الطُّلَقَاءُ</p>
+          <p lang="ur" dir="rtl">ترجمہ: اے قریش کے لوگو! تمہارا کیا خیال ہے کہ میں تمہارے ساتھ کیا کرنے والا ہوں؟ انہوں نے کہا: بھلائی کی امید ہے، آپ شریف بھائی ہیں اور شریف بھائی کے بیٹے ہیں۔ فرمایا: جاؤ، تم آزاد ہو۔ (سیرت ابن ہشام، فتح مکہ کا بیان)</p>
+          <p lang="ur" dir="rtl">ذرا اس جواب کو ٹھہر کر پڑھیے۔</p>
+          <p lang="ur" dir="rtl">نہ پرانی فہرست کھولی گئی۔ نہ ایک ایک ظلم گنایا گیا۔ نہ کہا گیا کہ پہلے معافی مانگو، پھر دیکھیں گے۔ بس ایک جملہ: جاؤ، تم آزاد ہو۔</p>
+          <p lang="ur" dir="rtl">اور یہ معافی صرف لفظوں کی نہیں تھی۔ اسی لیے اہل مکہ کو بعد میں الطلقاء کہا گیا، یعنی وہ لوگ جنہیں فتح مکہ کے دن آزاد کر دیا گیا تھا۔ یہ نام صحیح احادیث میں بھی آیا ہے۔ حضرت انس رضی اللہ عنہ کی روایت میں حنین کے دن کا ذکر کرتے ہوئے الطلقاء کا لفظ موجود ہے۔ (بخاری شریف: 4333، مسلم شریف: 1059)</p>
+          <p lang="ur" dir="rtl">یعنی معافی اتنی واضح تھی کہ وہ لوگ اسی نام سے پہچانے جانے لگے۔</p>
+          <p lang="ur" dir="rtl">اب سوال یہ ہے: اتنی بڑی طاقت کے باوجود بدلہ کیوں نہیں لیا گیا؟</p>
+          <p lang="ur" dir="rtl">جواب نبی کریم ﷺ کی پوری زندگی میں ملتا ہے۔ ام المومنین حضرت عائشہ رضی اللہ عنہا فرماتی ہیں:</p>
+          <p lang="ur" dir="rtl">مَا خُيِّرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَيْنَ أَمْرَيْنِ إِلَّا أَخَذَ أَيْسَرَهُمَا، مَا لَمْ يَكُنْ إِثْمًا، فَإِنْ كَانَ إِثْمًا كَانَ أَبْعَدَ النَّاسِ مِنْهُ، وَمَا انْتَقَمَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِنَفْسِهِ، إِلَّا أَنْ تُنْتَهَكَ حُرْمَةُ اللَّهِ فَيَنْتَقِمَ لِلَّهِ بِهَا</p>
+          <p lang="ur" dir="rtl">ترجمہ: نبی کریم ﷺ کو جب بھی دو کاموں میں اختیار دیا گیا تو آپ نے آسان کو اختیار فرمایا، بشرطیکہ وہ گناہ نہ ہو۔ اگر وہ گناہ ہوتا تو آپ اس سے سب سے زیادہ دور ہوتے۔ اور نبی کریم ﷺ نے اپنی ذات کے لیے کبھی بدلہ نہیں لیا، مگر جب اللہ تعالیٰ کی حرمت پامال کی جاتی تو اللہ تعالیٰ کے لیے اس کا بدلہ لیتے تھے۔ (بخاری شریف: 3560، مسلم شریف: 2327)</p>
+          <p lang="ur" dir="rtl">یہ جملہ فتح مکہ کی کنجی ہے: اپنی ذات کے لیے بدلہ نہیں۔</p>
+          <p lang="ur" dir="rtl">اپنی ذات کا زخم ہو تو معافی۔ اللہ تعالیٰ کے دین کی حرمت پامال ہو تو وہاں نرمی نہیں، وہاں حق کا قیام ہے۔ یہ فرق سمجھ آ جائے تو سیرت کے بہت سے باب خود کھل جاتے ہیں۔</p>
+          <p lang="ur" dir="rtl">قرآن مجید شریف نے اسی اخلاق کی ایک اور جھلک حضرت یوسف علیہ السلام کے قصے میں دکھائی ہے۔ بھائیوں نے کنویں میں ڈالا تھا، برسوں کی جدائی دی تھی۔ پھر جب وہی بھائی محتاج ہو کر سامنے آئے اور پہچان ہو گئی تو حضرت یوسف علیہ السلام نے فرمایا:</p>
+          <p lang="ur" dir="rtl">قَالَ لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ ۖ يَغْفِرُ اللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ الرَّاحِمِينَ</p>
+          <p lang="ur" dir="rtl">ترجمہ: فرمایا: آج تم پر کوئی ملامت نہیں۔ اللہ تعالیٰ تمہیں معاف فرمائے، اور وہ سب رحم کرنے والوں سے بڑھ کر رحم فرمانے والا ہے۔ (یوسف: 92)</p>
+          <p lang="ur" dir="rtl">لَا تَثْرِيبَ، آج کوئی ملامت نہیں۔ مفسرین نے لکھا ہے کہ اس کا مطلب ہے: آج نہ طعنہ دوں گا، نہ پرانا گناہ یاد دلاؤں گا۔</p>
+          <p lang="ur" dir="rtl">غور کیجیے، معافی صرف سزا چھوڑ دینے کا نام نہیں ہے۔ اصل معافی وہ ہے جس میں طعنہ بھی چھوڑ دیا جائے۔ ہم اکثر کہتے ہیں: معاف کر دیا، مگر پھر ہر ملاقات میں پرانی بات یاد دلاتے ہیں۔ زبان معاف کرتی ہے، لہجہ سزا دیتا رہتا ہے۔</p>
+          <p lang="ur" dir="rtl">سیرت ہمیں اس سے آگے لے جاتی ہے: معاف کرو، اور ملامت کا دروازہ بھی بند کر دو۔</p>
+          <p lang="ur" dir="rtl">آج ہماری زندگی میں یہ منظر کہاں آتا ہے؟</p>
+          <p lang="ur" dir="rtl">گھر میں ایک تلخ جملہ۔ دفتر میں ایک ناانصافی۔ رشتہ دار کی ایک زیادتی۔ دوست کی ایک بے وفائی۔ پھر مہینوں دل میں حساب چلتا رہتا ہے۔ ہم بدلہ شاید نہ بھی لیں، مگر دل کا بوجھ اتارتے بھی نہیں۔ سوشل میڈیا پر ایک پوسٹ، ایک طنز، ایک اشارہ، اور پرانا زخم پھر ہرا ہو جاتا ہے۔</p>
+          <p lang="ur" dir="rtl">فتح مکہ ہمیں یہ نہیں سکھاتا کہ ظلم کو ظلم نہ کہو۔ حق کو حق کہنا لازم ہے، اور جہاں اللہ تعالیٰ کی حدود پامال ہوں وہاں خاموشی درست نہیں۔ فتح مکہ یہ سکھاتا ہے کہ اپنی ذات کے زخم پر طاقت کے وقت بھی بدلہ نہ لو۔ جس دن تم اوپر ہو، اس دن تمہارا اخلاق تمہاری اصل پہچان ہے۔ کمزوری میں معاف کرنا مجبوری ہو سکتی ہے، طاقت میں معاف کرنا کردار ہوتا ہے۔</p>
+          <p lang="ur" dir="rtl">خلاصہ یہ ہے:</p>
+          <p lang="ur" dir="rtl">اول، اصل بڑائی بدلہ لینے کی قدرت کے باوجود معاف کر دینے میں ہے۔</p>
+          <p lang="ur" dir="rtl">دوم، اپنی ذات کے لیے انتقام نبی کریم ﷺ کا طریقہ نہیں تھا۔</p>
+          <p lang="ur" dir="rtl">سوم، مکمل معافی میں طعنہ اور ملامت بھی ختم ہو جاتی ہے، جیسے حضرت یوسف علیہ السلام نے فرمایا: آج تم پر کوئی ملامت نہیں۔</p>
+          <p lang="ur" dir="rtl">اللہ تعالیٰ ہمیں طاقت کے وقت معاف کرنے والا دل عطا فرمائے، اور ہمارے دلوں سے کینہ اور پرانے حساب نکال دے۔ آمین۔</p>
+          <p lang="ur" dir="rtl">واللہ تعالیٰ اعلم</p>
+          <p lang="ur" dir="rtl">حافظ نصیر الحق</p>
+          <p lang="en" dir="ltr" class="ltr-p">#SeeratUnNabi</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/permalink.php?story_fbid=pfbid021ChedC3PSJxdziJ98njDa85hDYr1i2hNbWkGyHRUdi3Q63ZjQmttbJ1fa1y8vR9Xl&amp;id=100094519449892" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=%D8%B7%D8%A7%D9%82%D8%AA%20%DB%81%D8%A7%D8%AA%DA%BE%20%D9%85%DB%8C%DA%BA%20%DB%81%D9%88%20%D8%AA%D9%88%20%D9%85%D8%B9%D8%A7%D9%81%20%DA%A9%D8%B1%D9%86%D8%A7%20%D8%B3%D8%A8%20%D8%B3%DB%92%20%D9%85%D8%B4%DA%A9%D9%84%20%DA%A9%DB%8C%D9%88%DA%BA%20%DB%81%D9%88%D8%AA%D8%A7%20%DB%81%DB%92%D8%9F%0Ahttps%3A//www.facebook.com/permalink.php%3Fstory_fbid%3Dpfbid021ChedC3PSJxdziJ98njDa85hDYr1i2hNbWkGyHRUdi3Q63ZjQmttbJ1fa1y8vR9Xl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid021ChedC3PSJxdziJ98njDa85hDYr1i2hNbWkGyHRUdi3Q63ZjQmttbJ1fa1y8vR9Xl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="طاقت ہاتھ میں ہو تو معاف کرنا سب سے مشکل کیوں ہوتا ہے؟
+https://www.facebook.com/permalink.php?story_fbid=pfbid021ChedC3PSJxdziJ98njDa85hDYr1i2hNbWkGyHRUdi3Q63ZjQmttbJ1fa1y8vR9Xl&amp;id=100094519449892">لنک کاپی کریں</button>
+        </div>
+      </article>
+      <article class="art-card" data-cat="حدیث شریف" id="article-9">
+        <div class="art-cover cov-c" role="img" aria-label="اللہ صورت اور مال نہیں دیکھتا، دل اور عمل دیکھتا ہے"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 11C19.5 15.4 12 20 12 20z"/></svg><span class="cov-cat" lang="ur" dir="rtl">حدیث شریف</span><span class="cov-title" lang="ur" dir="rtl">اللہ صورت اور مال نہیں دیکھتا، دل اور عمل دیکھتا ہے</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">حدیث شریف</span>
+          <span class="art-sub" lang="ur" dir="rtl">حدیث شریف</span>
+          <time class="art-date" lang="ur" dir="rtl">18 دسمبر 2026، 5:44 PM</time>
+        </div>
+        <h3 class="art-title" lang="ur" dir="rtl">اللہ صورت اور مال نہیں دیکھتا، دل اور عمل دیکھتا ہے</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="ur" dir="rtl">إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ</p>
+          <p lang="ur" dir="rtl">(مسلم شریف: 2564)</p>
+          <p lang="ur" dir="rtl">اللہ صورت اور مال نہیں دیکھتا، دل اور عمل دیکھتا ہے۔</p>
+          <p lang="ur" dir="rtl">اللہ تعالیٰ ہمارے دلوں کو اخلاص سے بھر دے اور ہمارے اعمال کو اپنی رضا کے لیے قبول فرمائے۔ آمین۔</p>
+          <p lang="en" dir="ltr" class="ltr-p">#HafizNaseerUlHaq #Islam #IslamicReminder #Hadith #SahihMuslim #Dil #Ikhlas #Amaal #Quran #Sunnah #Deen #Imaan #IslamicPost #IslamicQuotes #IslamicMotivation #DailyReminder #IslamicDaily #IslamicContent #Muslim #Allah #Dua #Sabr #Shukr #Tawakkul #Alhamdulillah #SubhanAllah #AllahuAkbar #حدیث_شریف #اسلامی_پیغام #Viral</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/permalink.php?story_fbid=pfbid035NFRJYQS6s4gj8YQdFuYJoJE9rJhBaRy2becpBCSHf7rHXL7sSqd8NeCBf5kENZl&amp;id=100094519449892" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=%D8%A7%D9%84%D9%84%DB%81%20%D8%B5%D9%88%D8%B1%D8%AA%20%D8%A7%D9%88%D8%B1%20%D9%85%D8%A7%D9%84%20%D9%86%DB%81%DB%8C%DA%BA%20%D8%AF%DB%8C%DA%A9%DA%BE%D8%AA%D8%A7%D8%8C%20%D8%AF%D9%84%20%D8%A7%D9%88%D8%B1%20%D8%B9%D9%85%D9%84%20%D8%AF%DB%8C%DA%A9%DA%BE%D8%AA%D8%A7%20%DB%81%DB%92%0Ahttps%3A//www.facebook.com/permalink.php%3Fstory_fbid%3Dpfbid035NFRJYQS6s4gj8YQdFuYJoJE9rJhBaRy2becpBCSHf7rHXL7sSqd8NeCBf5kENZl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid035NFRJYQS6s4gj8YQdFuYJoJE9rJhBaRy2becpBCSHf7rHXL7sSqd8NeCBf5kENZl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="اللہ صورت اور مال نہیں دیکھتا، دل اور عمل دیکھتا ہے
+https://www.facebook.com/permalink.php?story_fbid=pfbid035NFRJYQS6s4gj8YQdFuYJoJE9rJhBaRy2becpBCSHf7rHXL7sSqd8NeCBf5kENZl&amp;id=100094519449892">لنک کاپی کریں</button>
+        </div>
+      </article>
+      <article class="art-card" data-cat="فقہ و مسائل" id="article-10">
+        <div class="art-cover" role="img" aria-label="Jumme Ke Din Ghusl — Sunnat Hai Ya Wajib?"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v13M6 20h12M12 6H5m7 0h7M5 6l-2.2 5a3.4 3.4 0 0 0 4.4 0L5 6zm14 0l-2.2 5a3.4 3.4 0 0 0 4.4 0L19 6z"/></svg><span class="cov-cat" lang="ur" dir="rtl">فقہ و مسائل</span><span class="cov-title" lang="en" dir="ltr">Jumme Ke Din Ghusl — Sunnat Hai Ya Wajib?</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">فقہ و مسائل</span>
+          <span class="art-sub" lang="ur" dir="rtl">فقہ و مسائل</span>
+          <time class="art-date" lang="ur" dir="rtl">18 دسمبر 2026، 5:00 PM</time>
+        </div>
+        <h3 class="art-title" lang="en" dir="ltr">Jumme Ke Din Ghusl — Sunnat Hai Ya Wajib?</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">سوال: کیا جمعہ کے دن غسل کرنا سنت ہے؟ اور اگر کوئی غسل نہ کرے تو کیا اس کی نماز ہو جاتی…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="en" dir="ltr" class="ltr-p">Jumme Ke Din Ghusl — Sunnat Hai Ya Wajib?</p>
+          <p lang="ur" dir="rtl">سوال: کیا جمعہ کے دن غسل کرنا سنت ہے؟ اور اگر کوئی غسل نہ کرے تو کیا اس کی نماز ہو جاتی ہے؟</p>
+          <p lang="ur" dir="rtl">جواب: جس شخص پر جمعہ کی نماز فرض ہے، اس کے لیے جمعہ کے دن غسل کرنا سنت ہے۔ بہتر یہ ہے کہ نمازِ جمعہ سے پہلے، مسجد جانے کے قریب وقت میں غسل کر لیا جائے۔ اگر کوئی شخص غسل نہ کر سکے تو وہ گنہگار نہیں ہوتا اور اس کی نمازِ جمعہ بھی درست ہو جاتی ہے، البتہ بلا عذر اس سنت کو چھوڑنے کی عادت نہیں بنانی چاہیے۔</p>
+          <p lang="ur" dir="rtl">• نمازِ جمعہ کے لیے غسل کرنا سنت ہے۔</p>
+          <p lang="ur" dir="rtl">• نماز سے پہلے قریبی وقت میں غسل کرنا بہتر ہے۔</p>
+          <p lang="ur" dir="rtl">• غسل نہ کرے تو گناہ نہیں، نماز ہو جاتی ہے۔</p>
+          <p lang="ur" dir="rtl">• بلا عذر چھوڑنے کی عادت نہ بنائیں۔</p>
+          <p lang="ur" dir="rtl">واللہ تعالیٰ اعلم</p>
+          <p lang="en" dir="ltr" class="ltr-p">#JummeKaGhusl</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/permalink.php?story_fbid=pfbid0BVKNMb4LYuPYhoiAwwvtu34nq8AuJEFrf8Qq1JRzxPMHhCJEZDCPQNWPUtf3KL7Kl&amp;id=100094519449892" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=Jumme%20Ke%20Din%20Ghusl%20%E2%80%94%20Sunnat%20Hai%20Ya%20Wajib%3F%0Ahttps%3A//www.facebook.com/permalink.php%3Fstory_fbid%3Dpfbid0BVKNMb4LYuPYhoiAwwvtu34nq8AuJEFrf8Qq1JRzxPMHhCJEZDCPQNWPUtf3KL7Kl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0BVKNMb4LYuPYhoiAwwvtu34nq8AuJEFrf8Qq1JRzxPMHhCJEZDCPQNWPUtf3KL7Kl%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="Jumme Ke Din Ghusl — Sunnat Hai Ya Wajib?
+https://www.facebook.com/permalink.php?story_fbid=pfbid0BVKNMb4LYuPYhoiAwwvtu34nq8AuJEFrf8Qq1JRzxPMHhCJEZDCPQNWPUtf3KL7Kl&amp;id=100094519449892">لنک کاپی کریں</button>
+        </div>
+      </article>
+      <article class="art-card" data-cat="رجب شریف" id="article-11">
+        <div class="art-cover cov-b" role="img" aria-label="06 رجب شریف — حضرت خواجہ معین الدین چشتی اجمیری رحمۃ اللہ علیہ"><svg class="cov-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a7 7 0 0 1 7 7H5a7 7 0 0 1 7-7z"/><path d="M12 3V1.8M4 10v9h16v-9M9.5 19v-4a2.5 2.5 0 0 1 5 0v4M2.5 19h19"/></svg><span class="cov-cat" lang="ur" dir="rtl">رجب شریف</span><span class="cov-title" lang="en" dir="ltr">06 رجب شریف — حضرت خواجہ معین الدین چشتی اجمیری رحمۃ اللہ علیہ</span><span class="cov-rule" aria-hidden="true"><i></i></span><span class="cov-author" lang="ur" dir="rtl">حافظ نصیر الحق · معارف اکیڈمی</span></div>
+        <div class="art-meta">
+          <span class="art-badge" lang="ur" dir="rtl">رجب شریف</span>
+          <span class="art-sub" lang="ur" dir="rtl">رجب شریف / خواجہ معین الدین چشتی رحمۃ اللہ علیہ</span>
+          <time class="art-date" lang="ur" dir="rtl">17 دسمبر 2026، 9:13 PM</time>
+        </div>
+        <h3 class="art-title" lang="ur" dir="rtl">06 رجب شریف — حضرت خواجہ معین الدین چشتی اجمیری رحمۃ اللہ علیہ</h3>
+        <p class="art-excerpt" lang="ur" dir="rtl">06 رجب شریف، حضرت خواجہ معین الدین چشتی اجمیری رحمۃ اللہ علیہ۔ اللہ پاک آپ کے صدقے ہماری مغفرت فرمائے اور دلوں کو نور ایمان سے منور فرمائے۔…</p>
+        <details class="art-full">
+          <summary><span lang="ur" dir="rtl">مکمل تحریر یہیں ویب سائٹ پر پڑھیں</span> · Read Full Article</summary>
+          <div class="art-body">
+          <p lang="ur" dir="rtl">06 رجب شریف، حضرت خواجہ معین الدین چشتی اجمیری رحمۃ اللہ علیہ۔ اللہ پاک آپ کے صدقے ہماری مغفرت فرمائے اور دلوں کو نور ایمان سے منور فرمائے۔ آمین۔</p>
+          <p lang="ur" dir="rtl">#خواجہ_معین_الدین_چشتی #رجب_شریف #HafizNaseerUlHaq</p>
+          </div>
+        </details>
+        <div class="art-actions">
+          <a class="art-btn art-fb" href="https://www.facebook.com/permalink.php?story_fbid=pfbid0S26HTaM8n6G2VUFDJCoe9BSFNfTnWoJHo5neZfnD3EfReaJm7TmVCNcW7u62VUpul&amp;id=100094519449892" target="_blank" rel="noopener" lang="ur" dir="rtl">فیس بک پر پڑھیں</a>
+          <a class="art-btn art-wa" href="https://wa.me/?text=06%20%D8%B1%D8%AC%D8%A8%20%D8%B4%D8%B1%DB%8C%D9%81%20%E2%80%94%20%D8%AD%D8%B6%D8%B1%D8%AA%20%D8%AE%D9%88%D8%A7%D8%AC%DB%81%20%D9%85%D8%B9%DB%8C%D9%86%20%D8%A7%D9%84%D8%AF%DB%8C%D9%86%20%DA%86%D8%B4%D8%AA%DB%8C%20%D8%A7%D8%AC%D9%85%DB%8C%D8%B1%DB%8C%20%D8%B1%D8%AD%D9%85%DB%83%20%D8%A7%D9%84%D9%84%DB%81%20%D8%B9%D9%84%DB%8C%DB%81%0Ahttps%3A//www.facebook.com/permalink.php%3Fstory_fbid%3Dpfbid0S26HTaM8n6G2VUFDJCoe9BSFNfTnWoJHo5neZfnD3EfReaJm7TmVCNcW7u62VUpul%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp پر شیئر</a>
+          <a class="art-btn art-share" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0S26HTaM8n6G2VUFDJCoe9BSFNfTnWoJHo5neZfnD3EfReaJm7TmVCNcW7u62VUpul%26id%3D100094519449892" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook پر شیئر</a>
+          <button type="button" class="art-btn art-copy" data-copy="06 رجب شریف — حضرت خواجہ معین الدین چشتی اجمیری رحمۃ اللہ علیہ
+https://www.facebook.com/permalink.php?story_fbid=pfbid0S26HTaM8n6G2VUFDJCoe9BSFNfTnWoJHo5neZfnD3EfReaJm7TmVCNcW7u62VUpul&amp;id=100094519449892">لنک کاپی کریں</button>
+        </div>
+      </article>
+    </div>
+    <div class="art-follow reveal">
+      <div>
+        <h3 lang="ur" dir="rtl">روزانہ کی نئی تحریر سب سے پہلے پائیں</h3>
+        <p>Follow <b>Hafiz Naseer Ul Haq</b> on Facebook — the official page linked with Maarif Academy — and every day's new writing will reach you. New articles are added here daily too, so this library keeps growing for readers everywhere.</p>
       </div>
+      <a class="btn btn-fb" href="https://facebook.com/people/Hafiz-Naseer-Ul-Haq/100094519449892/" target="_blank" rel="noopener">Open Facebook Page</a>
     </div>
   </div>
 </section>
@@ -1539,6 +2020,46 @@ footer ul a:hover{color:var(--gold2)}
   }
 
   document.getElementById("year").textContent = new Date().getFullYear();
+})();
+</script>
+<script>
+/* Articles: category filter + copy share text */
+(function(){
+  var pills=document.querySelectorAll('.art-pill');
+  var cards=document.querySelectorAll('.art-card');
+  var count=document.getElementById('artCount');
+  function show(cat){
+    var n=0;
+    cards.forEach(function(c){
+      var on=(cat==='all'||c.getAttribute('data-cat')===cat);
+      c.classList.toggle('hide',!on);
+      if(on)n++;
+    });
+    if(count)count.textContent=n+' تحریریں · '+n+(n===1?' article':' articles');
+  }
+  pills.forEach(function(p){
+    p.addEventListener('click',function(){
+      pills.forEach(function(x){x.classList.remove('active')});
+      p.classList.add('active');
+      show(p.getAttribute('data-filter'));
+    });
+  });
+  show('all');
+  document.querySelectorAll('.art-copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var text=b.getAttribute('data-copy')||'';
+      var done=function(){var old=b.textContent;b.textContent='کاپی ہو گیا ✓';setTimeout(function(){b.textContent=old},2200)};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){fallback()});
+      }else fallback();
+      function fallback(){
+        var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done()}catch(e){}
+        document.body.removeChild(ta);
+      }
+    });
+  });
 })();
 </script>
 </body>
